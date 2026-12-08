@@ -1,0 +1,199 @@
+﻿/* Jquery overrides */
+.ui-datepicker-trigger { position: relative; top: 5px; }
+/*  End overrides */
+
+#divMenu {
+    background-color: #FFFFFF;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 8pt; 
+}
+
+#divBorderLine {
+    color: #FFFFFF; 
+    background-color: #6D7886; 
+    border: thin solid #FFFFFF; 
+    font-size: 8pt; 
+    text-transform: uppercase; 
+    height: 15px;
+}
+
+#divFooter {
+    color: #FFFFFF; 
+    background-color: #6D7886; 
+    border: thin solid #FFFFFF; 
+    font-size: 8pt; 
+    text-transform: uppercase;
+}
+
+
+body { 
+    background-color: #FFFFFF;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 8pt; 
+}
+
+div {
+    background-color: #F7F7F7;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 8pt; 
+}
+
+p
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10pt; 
+    color: black;
+}
+
+/* header text on page */
+h3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px; 
+    color: black;
+}
+
+h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px; 
+    text-decoration: underline; 
+    color: black;
+}
+
+/* textbox */
+input
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 8pt; 
+}
+
+/* text box area */
+textarea
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 8pt; 
+}
+
+/* drop down list */
+select
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 8pt; 
+}
+
+/* drop down list options */
+option
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 8pt; 
+}
+
+/* hide columns in gridview */
+.hiddencol
+{
+    display: none;
+}
+
+/* error messages on pages*/
+.ErrorMsg
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10pt; 
+    color: red;
+}
+
+/* success messages on pages */
+.SuccessMsg
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10pt; 
+    color: Blue;
+}
+
+/* header menu links */
+.MainMenu:link
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px; 
+    text-decoration: none; 
+    color: black;
+}
+
+.MainMenu:visited
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px; 
+    text-decoration: none; 
+    color: black;
+}
+
+/* sub menu links */
+.SubMenu:link
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10pt; 
+    text-decoration: none; 
+    color: black;
+}
+
+.SubMenu:hover
+{
+    cursor: pointer;
+}
+
+.SubMenu:visited
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10pt; 
+    text-decoration: none; 
+    color: black;
+}
+
+
+
+
+/* export link on dashboard page*/
+.ExportLink
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+    color:#99CC00;
+}
+
+/* back to reports link on report pages */
+.BackToReportLink
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+    color: blue;
+}
+
+.Footer
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 7pt; 
+    color: White;
+}
+
+.Instructions
+{
+    border:2px solid;
+    border-color: #99CC00;
+}
+
+.Notes
+{
+    border:2px solid;
+    border-color: mediumblue;
+}
+
+.NoRecords
+{
+    border:1px solid;
+    border-color: black;
+    background-color: white;
+}
+
+#BodyContent_gvUsers th a {
+    text-decoration: none;
+}

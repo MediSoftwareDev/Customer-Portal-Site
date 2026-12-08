@@ -1,0 +1,143 @@
+﻿<%@ Page Language="vb" AutoEventWireup="false" MasterPageFile="~/Site.Master" CodeBehind="ClientReview.aspx.vb" Inherits="Customer_Portal.ClientReview" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="BodyContent" runat="server">
+
+    <script type="text/javascript">
+
+        function yearsDiff(d1, d2) { let date1 = new Date(d1); let date2 = new Date(d2); let yearsDiff = date2.getFullYear() - date1.getFullYear(); return yearsDiff; }
+
+        function monthsDiff(d1, d2) { let date1 = new Date(d1); let date2 = new Date(d2); let years = yearsDiff(d1, d2); let months = (years * 12) + (date2.getMonth() - date1.getMonth()); return months; }
+
+        function checkDateDiff() {
+
+            var p1BeginDate = document.getElementById("<%= tbP1BeginDate.ClientID %>").value
+            var p1EndDate = document.getElementById("<%= tbP1EndDate.ClientID %>").value
+
+            var p2BeginDate = document.getElementById("<%= tbP2BeginDate.ClientID %>").value
+            var p2EndDate = document.getElementById("<%= tbP2EndDate.ClientID %>").value
+
+            if (monthsDiff(p1BeginDate, p1EndDate) > 11) {
+                alert("Period 1 Date Range difference should be less than or equal to 12 months")
+                return false
+            }
+
+            if (monthsDiff(p2BeginDate, p2EndDate) > 11) {
+                alert("Period 2 Date Range difference should be less than or equal to 12 months")
+                return false
+            }
+
+            return true
+        }
+
+    </script>
+
+    <!-- CLIENT REVIEW -->
+    <div align="center">
+
+        <table width="65%">
+            <tr>
+                <td colspan="2" align="left">
+                    <h3>Client Review</h3>
+                </td>
+                <td align="right">
+                    <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="/Reports.aspx" onmouseover="ChangePageLinkOn(this.id)" onmouseout="ChangePageLinkOff(this.id)" CssClass="BackToReportLink">Back To Reports</asp:HyperLink></td>
+            </tr>
+            <tr>
+                <td>
+                    <br />
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4">Please enter a begin and end date for each period then click Run Report. Processing can take a little while so please be patient.</td>
+            </tr>
+            <tr>
+                <td>
+                    <br />
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <table>
+                        <tr>
+                            <td>Data to Display:</td>
+                            <td>
+                                <asp:DropDownList ID="ddlVersion" runat="server" AutoPostBack="true" Height="24px">
+                                    <asp:ListItem Value="DOE">Date of Entry</asp:ListItem>
+                                    <asp:ListItem Value="DOS">Date of Service</asp:ListItem>
+                                </asp:DropDownList>
+
+                            </td>
+                            <td width="10px"></td>
+                            <td colspan="2">* Date Range difference should be less than or equal to 12 months. </td>
+                        </tr>
+
+                        <tr>
+                            <td>Period 1 Begin Date:</td>
+                            <td>
+                                <asp:TextBox ID="tbP1BeginDate" runat="server" CssClass="datebox" />
+                                <asp:RequiredFieldValidator ID="RequiredFieldValidator1" runat="server" ControlToValidate="tbP1BeginDate" Display="Dynamic" ErrorMessage="* Required" SetFocusOnError="True" ForeColor="Red" ValidationGroup="Run"></asp:RequiredFieldValidator>
+                                <asp:RegularExpressionValidator ID="P1BeginDateValidator" runat="server" ControlToValidate="tbP1BeginDate" SetFocusOnError="true" Display="Dynamic" ErrorMessage="Enter Date in MM/DD/YYYY format" ForeColor="Red" ValidationGroup="Run" ValidationExpression="^(((0?[1-9]|1[012])/(0?[1-9]|1\d|2[0-8])|(0?[13456789]|1[012])/(29|30)|(0?[13578]|1[02])/31)/(19|[2-9]\d)\d{2}|0?2/29/((19|[2-9]\d)(0[48]|[2468][048]|[13579][26])|(([2468][048]|[3579][26])00)))$"></asp:RegularExpressionValidator>
+                            </td>
+                            <td width="10px"></td>
+                            <td>Period 2 Begin Date:</td>
+                            <td>
+                                <asp:TextBox ID="tbP2BeginDate" runat="server" CssClass="datebox" />
+                                <asp:RequiredFieldValidator ID="RequiredFieldValidator3" runat="server" ControlToValidate="tbP2BeginDate" Display="Dynamic" ErrorMessage="* Required" SetFocusOnError="True" ForeColor="Red" ValidationGroup="Run"></asp:RequiredFieldValidator>
+                                <asp:RegularExpressionValidator ID="P2BeginDateValidator" runat="server" ControlToValidate="tbP2BeginDate" SetFocusOnError="true" Display="Dynamic" ErrorMessage="Enter Date in MM/DD/YYYY format" ForeColor="Red" ValidationGroup="Run" ValidationExpression="^(((0?[1-9]|1[012])/(0?[1-9]|1\d|2[0-8])|(0?[13456789]|1[012])/(29|30)|(0?[13578]|1[02])/31)/(19|[2-9]\d)\d{2}|0?2/29/((19|[2-9]\d)(0[48]|[2468][048]|[13579][26])|(([2468][048]|[3579][26])00)))$"></asp:RegularExpressionValidator>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Period 1 End Date:</td>
+                            <td>
+                                <asp:TextBox ID="tbP1EndDate" runat="server" CssClass="datebox" />
+                                <asp:RequiredFieldValidator ID="RequiredFieldValidator2" runat="server" ControlToValidate="tbP1EndDate" Display="Dynamic" ErrorMessage="* Required" SetFocusOnError="True" ForeColor="Red" ValidationGroup="Run"></asp:RequiredFieldValidator>
+                                <asp:RegularExpressionValidator ID="P1EndDateValidator" runat="server" ControlToValidate="tbP1EndDate" SetFocusOnError="true" Display="Dynamic" ErrorMessage="Enter Date in MM/DD/YYYY format" ForeColor="Red" ValidationGroup="Run" ValidationExpression="^(((0?[1-9]|1[012])/(0?[1-9]|1\d|2[0-8])|(0?[13456789]|1[012])/(29|30)|(0?[13578]|1[02])/31)/(19|[2-9]\d)\d{2}|0?2/29/((19|[2-9]\d)(0[48]|[2468][048]|[13579][26])|(([2468][048]|[3579][26])00)))$"></asp:RegularExpressionValidator>
+                                <asp:CompareValidator ID="CompareValidator1" runat="server" ControlToCompare="tbP1BeginDate" ControlToValidate="tbP1EndDate" Type="Date" Operator="GreaterThanEqual" SetFocusOnError="true" Display="Dynamic" ErrorMessage="End Date must be greater than or equal to Begin Date" ForeColor="Red" ValidationGroup="Run"></asp:CompareValidator>
+                            </td>
+                            <td width="10px"></td>
+                            <td>Period 2 End Date:</td>
+                            <td>
+                                <asp:TextBox ID="tbP2EndDate" runat="server" CssClass="datebox" />
+                                <asp:RequiredFieldValidator ID="RequiredFieldValidator4" runat="server" ControlToValidate="tbP2EndDate" Display="Dynamic" ErrorMessage="* Required" SetFocusOnError="True" ForeColor="Red" ValidationGroup="Run"></asp:RequiredFieldValidator>
+                                <asp:RegularExpressionValidator ID="P2EndDateValidator" runat="server" ControlToValidate="tbP2EndDate" SetFocusOnError="true" Display="Dynamic" ErrorMessage="Enter Date in MM/DD/YYYY format" ForeColor="Red" ValidationGroup="Run" ValidationExpression="^(((0?[1-9]|1[012])/(0?[1-9]|1\d|2[0-8])|(0?[13456789]|1[012])/(29|30)|(0?[13578]|1[02])/31)/(19|[2-9]\d)\d{2}|0?2/29/((19|[2-9]\d)(0[48]|[2468][048]|[13579][26])|(([2468][048]|[3579][26])00)))$"></asp:RegularExpressionValidator>
+                                <asp:CompareValidator ID="CompareValidator2" runat="server" ControlToCompare="tbP2BeginDate" ControlToValidate="tbP2EndDate" Type="Date" Operator="GreaterThanEqual" SetFocusOnError="true" Display="Dynamic" ErrorMessage="End Date must be greater than or equal to Begin Date" ForeColor="Red" ValidationGroup="Run"></asp:CompareValidator>
+                            </td>
+                        </tr>
+                        <tr id="trESSplit" runat="server" visible="false">
+                            <td>Report Type:</td>
+                            <td>
+                                <asp:RadioButtonList ID="rdbtnESSplit" runat="server" RepeatDirection="Horizontal" TextAlign="Left">
+                                    <asp:ListItem Value="2" Selected="True">All</asp:ListItem>
+                                    <asp:ListItem Value="1">Emergency</asp:ListItem>
+                                    <asp:ListItem Value="0">Non-Emergency</asp:ListItem>
+                                </asp:RadioButtonList>
+                            </td>
+                            <td colspan="5"></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <br />
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <asp:Button ID="btnRunReport" runat="server" Text="Run Report" ValidationGroup="Run" OnClientClick="if(Page_ClientValidate()) return checkDateDiff();" /></td>
+            </tr>
+            <tr>
+                <td>
+                    <br />
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <asp:Label ID="lbError" runat="server" EnableViewState="False" CssClass="ErrorMsg"></asp:Label>
+                </td>
+            </tr>
+        </table>
+
+    </div>
+
+</asp:Content>

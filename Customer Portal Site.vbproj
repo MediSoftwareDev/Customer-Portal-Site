@@ -1,0 +1,1027 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{E4648565-99F3-4F31-8996-35DA798AF108}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Customer_Portal</RootNamespace>
+    <AssemblyName>Customer Portal</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <MyType>Custom</MyType>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <Use64BitIISExpress />
+    <UseGlobalApplicationHostFile />
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>Customer Portal.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>Customer Portal.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AjaxControlToolkit, Version=20.1.0.0, Culture=neutral, PublicKeyToken=28f01b0e84b6d53e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\sageit1\Downloads\AjaxControlToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML">
+      <HintPath>C:\Users\sageit1\Desktop\CPSource\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus, Version=4.1.1.0, Culture=neutral, PublicKeyToken=ea159fdaa78159a1, processorArchitecture=MSIL">
+      <HintPath>packages\EPPlus.4.1.1\lib\net40\EPPlus.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.10.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic.Compatibility" />
+    <Reference Include="Microsoft.VisualBasic.Compatibility.Data" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.DataVisualization" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="bin\" />
+    <Folder Include="My Project\PublishProfiles\" />
+    <Folder Include="Reports\ClientCompare\" />
+    <Folder Include="Reports\DevUploads\UploadedFiles\" />
+    <Folder Include="Snapshot\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Customer_Portal" />
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Collections.Specialized" />
+    <Import Include="System.Configuration" />
+    <Import Include="System.Text" />
+    <Import Include="System.Text.RegularExpressions" />
+    <Import Include="System.Web" />
+    <Import Include="System.Web.Caching" />
+    <Import Include="System.Web.SessionState" />
+    <Import Include="System.Web.Security" />
+    <Import Include="System.Web.Profile" />
+    <Import Include="System.Web.UI" />
+    <Import Include="System.Web.UI.WebControls" />
+    <Import Include="System.Web.UI.WebControls.WebParts" />
+    <Import Include="System.Web.UI.HtmlControls" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Admin\ChargeRateTickets.aspx" />
+    <Content Include="Admin\CreateUserAccount.aspx" />
+    <Content Include="Admin\FileUpload.aspx" />
+    <Content Include="Admin\FolderSyncLog.aspx" />
+    <Content Include="Admin\GetUserFileDownloads.aspx" />
+    <Content Include="Admin\MaintainFacilityPayer.aspx" />
+    <Content Include="Admin\MaintainReportPayerGroup.aspx" />
+    <Content Include="ContactForm.html" />
+    <Content Include="Dashboard.aspx" />
+    <Content Include="Home.aspx" />
+    <Content Include="images\arrowdown.png" />
+    <Content Include="images\arrowup.png" />
+    <Content Include="images\Home_verify.png" />
+    <Content Include="images\Loading.gif" />
+    <Content Include="Reports\AccountSummaryReport.aspx" />
+    <Content Include="Reports\AdjustmentReviewReport.aspx" />
+    <Content Include="Reports\ALSProtocolReport.aspx" />
+    <Content Include="Reports\ARSelfPayReport.aspx" />
+    <Content Include="Reports\AssignmentReport.aspx" />
+    <Content Include="Reports\Charge360DegreeReport.aspx" />
+    <Content Include="Reports\ChargeSheetReport.aspx" />
+    <Content Include="Reports\ClientReview_2year2Qtr_Allclients.aspx" />
+    <Content Include="Reports\ClientReview_2year3Qtr_Allclients.aspx" />
+    <Content Include="Reports\ClientReview_2year_FacilityReport.aspx" />
+    <Content Include="Reports\ClientReview_3year_AllClients.aspx" />
+    <Content Include="Reports\DeductibleReviewReport.aspx" />
+    <Content Include="Reports\ExecutivePerformanceReport.aspx" />
+    <Content Include="Reports\MedicaidMCOKYASPP.aspx" />
+    <Content Include="Reports\PatientSafetyDataHistory.aspx" />
+    <Content Include="Reports\PatientSafetyPadFiles.aspx" />
+    <Content Include="Reports\PatientSearch.aspx" />
+    <Content Include="Reports\PatientSearchByCall.aspx" />
+    <Content Include="Reports\PayerReviewreport.aspx" />
+    <Content Include="Reports\ReturnMailReport.aspx" />
+    <Content Include="Reports\SelfPayReport.aspx" />
+    <Content Include="Reports\SignatureHoldReport.aspx" />
+    <Content Include="Reports\SignatureHoldReportAllClients.aspx" />
+    <Content Include="Admin\SnapshotProcess.aspx" />
+    <Content Include="AuditReports.aspx" />
+    <Content Include="images\HomeHeader_SignatureLibrary.png" />
+    <Content Include="MedicountSurvey.aspx" />
+    <Content Include="Reports\AdjustmentDetailByDateOfEntry.aspx" />
+    <Content Include="Reports\AdjustmentDetailByDateOfService.aspx" />
+    <Content Include="Reports\AdjustmentDetailByDOE.aspx" />
+    <Content Include="Reports\FacilitySummaryReport.aspx" />
+    <Content Include="Reports\MedicaidMCO.aspx" />
+    <Content Include="Reports\MedicaidMCO_Audit.aspx" />
+    <Content Include="Reports\MedicareMCO.aspx" />
+    <Content Include="ForgetPassword.aspx" />
+    <Content Include="images\Blue_question_mark_icon.png" />
+    <Content Include="images\email.png" />
+    <Content Include="images\key.png" />
+    <Content Include="images\login.png" />
+    <Content Include="images\login_green1.png" />
+    <Content Include="images\login_green2.png" />
+    <Content Include="images\Logo.jpg" />
+    <Content Include="images\logout_green1.png" />
+    <Content Include="images\logout_green2.png" />
+    <Content Include="images\Medicount_Logo_only.jpg" />
+    <Content Include="images\mobile.png" />
+    <Content Include="js\jquery-1.11.2.min.js" />
+    <Content Include="Reports\AgingReports.aspx" />
+    <Content Include="Reports\AuthDenialReport.aspx" />
+    <Content Include="Reports\ChargesBySoftware.aspx" />
+    <Content Include="Reports\ClientCompare.aspx" />
+    <Content Include="Reports\ClientReview_Allclients.aspx" />
+    <Content Include="Reports\EmailAlertSubscribers.aspx" />
+    <Content Include="Admin\FindUser.aspx" />
+    <Content Include="Admin\MaintainAccountExecutive.aspx" />
+    <Content Include="Admin\MaintainCompany.aspx" />
+    <Content Include="Admin\MaintainCompanyStaffNotification.aspx" />
+    <Content Include="Admin\MaintainContactUs.aspx" />
+    <Content Include="Admin\MaintainEPCRType.aspx" />
+    <Content Include="Admin\MaintainReportCategories.aspx" />
+    <Content Include="Admin\MaintainReportFilters.aspx" />
+    <Content Include="Admin\MaintainUploadFileType.aspx" />
+    <Content Include="Admin\MaintainUserAccount.aspx" />
+    <Content Include="Admin\MaintainNewsFeed.aspx" />
+    <Content Include="Admin\ScheduleMonthEndReports.aspx" />
+    <Content Include="cipher.aspx" />
+    <Content Include="ContactUs.aspx" />
+    <Content Include="css\smoothness\images\ui-bg_flat_0_aaaaaa_40x100.png" />
+    <Content Include="css\smoothness\images\ui-bg_flat_75_ffffff_40x100.png" />
+    <Content Include="css\smoothness\images\ui-bg_glass_55_fbf9ee_1x400.png" />
+    <Content Include="css\smoothness\images\ui-bg_glass_65_ffffff_1x400.png" />
+    <Content Include="css\smoothness\images\ui-bg_glass_75_dadada_1x400.png" />
+    <Content Include="css\smoothness\images\ui-bg_glass_75_e6e6e6_1x400.png" />
+    <Content Include="css\smoothness\images\ui-bg_glass_95_fef1ec_1x400.png" />
+    <Content Include="css\smoothness\images\ui-bg_highlight-soft_75_cccccc_1x100.png" />
+    <Content Include="css\smoothness\images\ui-icons_222222_256x240.png" />
+    <Content Include="css\smoothness\images\ui-icons_2e83ff_256x240.png" />
+    <Content Include="css\smoothness\images\ui-icons_454545_256x240.png" />
+    <Content Include="css\smoothness\images\ui-icons_888888_256x240.png" />
+    <Content Include="css\smoothness\images\ui-icons_cd0a0a_256x240.png" />
+    <Content Include="css\smoothness\jquery-ui-1.9.0.custom.css" />
+    <Content Include="css\smoothness\jquery-ui-1.9.0.custom.min.css" />
+    <Content Include="ErrorPermissions.aspx" />
+    <Content Include="FileDownload.aspx" />
+    <Content Include="FileUpload.aspx" />
+    <Content Include="images\Bullet.png" />
+    <Content Include="images\Bulletin_small.png" />
+    <Content Include="images\calendar.png" />
+    <Content Include="images\HomeHeader_FormsLibrary.png" />
+    <Content Include="images\HomeHeader_Alerts.png" />
+    <Content Include="images\HomeHeader_IndustryNews.png" />
+    <Content Include="images\HomeHeader_ReferenceLibrary.png" />
+    <Content Include="images\hub_logo_sm.png" />
+    <Content Include="images\MedicountCPLogo.png" />
+    <Content Include="images\New.png" />
+    <Content Include="js\jquery-ui-1.9.0.custom.min.js" />
+    <Content Include="MonthEndReportDownload.aspx" />
+    <Content Include="Reports.aspx" />
+    <Content Include="Reports\AdminReports.aspx" />
+    <Content Include="Reports\AveragePaymentPerCall.aspx" />
+    <Content Include="Reports\ClientReview.aspx" />
+    <Content Include="Reports\ClientReview_Consolidated.aspx" />
+    <Content Include="Reports\HighLowRunCount.aspx" />
+    <Content Include="Reports\MedicareMCO_Audit.aspx" />
+    <Content Include="Reports\NetRevenueComparison.aspx" />
+    <Content Include="Reports\PaymentBySoftware.aspx" />
+    <Content Include="Reports\PaymentDetailByDateOfEntryGB.aspx" />
+    <Content Include="Reports\PaymentDetailByDOE.aspx" />
+    <Content Include="Reports\PaymentForDaySheet.aspx" />
+    <Content Include="Reports\PaymentSummaryByDOE.aspx" />
+    <Content Include="Reports\PCSRepetitiveTransport.aspx" />
+    <Content Include="Reports\RefundDetailByDOE.aspx" />
+    <Content Include="Reports\RefundSummaryByDOE.aspx" />
+    <Content Include="Reports\UserReports.aspx" />
+    <Content Include="ResetPassword.aspx" />
+    <Content Include="RunsUpload.aspx" />
+    <Content Include="images\MedicountLogo.jpg" />
+    <Content Include="images\wrap_b_bg.png" />
+    <Content Include="Error.aspx" />
+    <Content Include="Login.aspx" />
+    <Content Include="js\CustomerPortal.js" />
+    <Content Include="js\jquery-1.8.2.js" />
+    <Content Include="js\jquery-ui-1.9.0.custom.js" />
+    <Content Include="css\CustomerPortal.css" />
+    <Content Include="Admin\SiteAdministration.aspx" />
+    <Content Include="Unsubscribe.aspx" />
+    <Content Include="UserAccountManagement.aspx" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="WUC\MaintainCreateUser.ascx" />
+    <Content Include="WUC\MaintainUserAccount.ascx" />
+    <Content Include="WUC\UserAccountList.ascx" />
+    <Content Include="xml\email-autoreplies.xml">
+      <SubType>Designer</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\ChargeRateTickets.aspx.designer.vb">
+      <DependentUpon>ChargeRateTickets.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ChargeRateTickets.aspx.vb">
+      <DependentUpon>ChargeRateTickets.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\CreateUserAccount.aspx.designer.vb">
+      <DependentUpon>CreateUserAccount.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\CreateUserAccount.aspx.vb">
+      <DependentUpon>CreateUserAccount.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Admin\FileUpload.aspx.designer.vb">
+      <DependentUpon>FileUpload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FileUpload.aspx.vb">
+      <DependentUpon>FileUpload.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Admin\FolderSyncLog.aspx.designer.vb">
+      <DependentUpon>FolderSyncLog.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FolderSyncLog.aspx.vb">
+      <DependentUpon>FolderSyncLog.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Admin\GetUserFileDownloads.aspx.designer.vb">
+      <DependentUpon>GetUserFileDownloads.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\GetUserFileDownloads.aspx.vb">
+      <DependentUpon>GetUserFileDownloads.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Admin\MaintainFacilityPayer.aspx.designer.vb">
+      <DependentUpon>MaintainFacilityPayer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\MaintainFacilityPayer.aspx.vb">
+      <DependentUpon>MaintainFacilityPayer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\MaintainReportPayerGroup.aspx.designer.vb">
+      <DependentUpon>MaintainReportPayerGroup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\MaintainReportPayerGroup.aspx.vb">
+      <DependentUpon>MaintainReportPayerGroup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Content Include="App_Code\EMSSummaryReportChart.vb" />
+    <Compile Include="Dashboard.aspx.designer.vb">
+      <DependentUpon>Dashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Dashboard.aspx.vb">
+      <DependentUpon>Dashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Home.aspx.designer.vb">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Home.aspx.vb">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reports\AccountSummaryReport.aspx.designer.vb">
+      <DependentUpon>AccountSummaryReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\AccountSummaryReport.aspx.vb">
+      <DependentUpon>AccountSummaryReport.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\AdjustmentReviewReport.aspx.designer.vb">
+      <DependentUpon>AdjustmentReviewReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\AdjustmentReviewReport.aspx.vb">
+      <DependentUpon>AdjustmentReviewReport.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ALSProtocolReport.aspx.designer.vb">
+      <DependentUpon>ALSProtocolReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ALSProtocolReport.aspx.vb">
+      <DependentUpon>ALSProtocolReport.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ARSelfPayReport.aspx.designer.vb">
+      <DependentUpon>ARSelfPayReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ARSelfPayReport.aspx.vb">
+      <DependentUpon>ARSelfPayReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reports\AssignmentReport.aspx.designer.vb">
+      <DependentUpon>AssignmentReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\AssignmentReport.aspx.vb">
+      <DependentUpon>AssignmentReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reports\Charge360DegreeReport.aspx.designer.vb">
+      <DependentUpon>Charge360DegreeReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Charge360DegreeReport.aspx.vb">
+      <DependentUpon>Charge360DegreeReport.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ChargeSheetReport.aspx.designer.vb">
+      <DependentUpon>ChargeSheetReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ChargeSheetReport.aspx.vb">
+      <DependentUpon>ChargeSheetReport.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ClientReview_2year2Qtr_Allclients.aspx.designer.vb">
+      <DependentUpon>ClientReview_2year2Qtr_Allclients.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ClientReview_2year2Qtr_Allclients.aspx.vb">
+      <DependentUpon>ClientReview_2year2Qtr_Allclients.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ClientReview_2year3Qtr_Allclients.aspx.designer.vb">
+      <DependentUpon>ClientReview_2year3Qtr_Allclients.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ClientReview_2year3Qtr_Allclients.aspx.vb">
+      <DependentUpon>ClientReview_2year3Qtr_Allclients.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ClientReview_2year_FacilityReport.aspx.designer.vb">
+      <DependentUpon>ClientReview_2year_FacilityReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ClientReview_2year_FacilityReport.aspx.vb">
+      <DependentUpon>ClientReview_2year_FacilityReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ClientReview_3year_AllClients.aspx.designer.vb">
+      <DependentUpon>ClientReview_3year_AllClients.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ClientReview_3year_AllClients.aspx.vb">
+      <DependentUpon>ClientReview_3year_AllClients.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\DeductibleReviewReport.aspx.designer.vb">
+      <DependentUpon>DeductibleReviewReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\DeductibleReviewReport.aspx.vb">
+      <DependentUpon>DeductibleReviewReport.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ExecutivePerformanceReport.aspx.designer.vb">
+      <DependentUpon>ExecutivePerformanceReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ExecutivePerformanceReport.aspx.vb">
+      <DependentUpon>ExecutivePerformanceReport.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\MedicaidMCOKYASPP.aspx.designer.vb">
+      <DependentUpon>MedicaidMCOKYASPP.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\MedicaidMCOKYASPP.aspx.vb">
+      <DependentUpon>MedicaidMCOKYASPP.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\PatientSafetyDataHistory.aspx.designer.vb">
+      <DependentUpon>PatientSafetyDataHistory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\PatientSafetyDataHistory.aspx.vb">
+      <DependentUpon>PatientSafetyDataHistory.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\PatientSafetyPadFiles.aspx.designer.vb">
+      <DependentUpon>PatientSafetyPadFiles.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\PatientSafetyPadFiles.aspx.vb">
+      <DependentUpon>PatientSafetyPadFiles.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\PatientSearch.aspx.designer.vb">
+      <DependentUpon>PatientSearch.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\PatientSearch.aspx.vb">
+      <DependentUpon>PatientSearch.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\PatientSearchByCall.aspx.designer.vb">
+      <DependentUpon>PatientSearchByCall.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\PatientSearchByCall.aspx.vb">
+      <DependentUpon>PatientSearchByCall.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\PayerReviewreport.aspx.designer.vb">
+      <DependentUpon>PayerReviewreport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\PayerReviewreport.aspx.vb">
+      <DependentUpon>PayerReviewreport.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ReturnMailReport.aspx.designer.vb">
+      <DependentUpon>ReturnMailReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ReturnMailReport.aspx.vb">
+      <DependentUpon>ReturnMailReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reports\SelfPayReport.aspx.designer.vb">
+      <DependentUpon>SelfPayReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\SelfPayReport.aspx.vb">
+      <DependentUpon>SelfPayReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reports\SignatureHoldReport.aspx.designer.vb">
+      <DependentUpon>SignatureHoldReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\SignatureHoldReport.aspx.vb">
+      <DependentUpon>SignatureHoldReport.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\SignatureHoldReportAllClients.aspx.designer.vb">
+      <DependentUpon>SignatureHoldReportAllClients.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\SignatureHoldReportAllClients.aspx.vb">
+      <DependentUpon>SignatureHoldReportAllClients.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Admin\SnapshotProcess.aspx.designer.vb">
+      <DependentUpon>SnapshotProcess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\SnapshotProcess.aspx.vb">
+      <DependentUpon>SnapshotProcess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AuditReports.aspx.designer.vb">
+      <DependentUpon>AuditReports.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AuditReports.aspx.vb">
+      <DependentUpon>AuditReports.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="MedicountSurvey.aspx.designer.vb">
+      <DependentUpon>MedicountSurvey.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MedicountSurvey.aspx.vb">
+      <DependentUpon>MedicountSurvey.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\AdjustmentDetailByDateOfEntry.aspx.designer.vb">
+      <DependentUpon>AdjustmentDetailByDateOfEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\AdjustmentDetailByDateOfEntry.aspx.vb">
+      <DependentUpon>AdjustmentDetailByDateOfEntry.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\AdjustmentDetailByDateOfService.aspx.designer.vb">
+      <DependentUpon>AdjustmentDetailByDateOfService.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\AdjustmentDetailByDateOfService.aspx.vb">
+      <DependentUpon>AdjustmentDetailByDateOfService.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\AdjustmentDetailByDOE.aspx.designer.vb">
+      <DependentUpon>AdjustmentDetailByDOE.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\AdjustmentDetailByDOE.aspx.vb">
+      <DependentUpon>AdjustmentDetailByDOE.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\FacilitySummaryReport.aspx.designer.vb">
+      <DependentUpon>FacilitySummaryReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\FacilitySummaryReport.aspx.vb">
+      <DependentUpon>FacilitySummaryReport.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\MedicaidMCO.aspx.designer.vb">
+      <DependentUpon>MedicaidMCO.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\MedicaidMCO.aspx.vb">
+      <DependentUpon>MedicaidMCO.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\MedicaidMCO_Audit.aspx.designer.vb">
+      <DependentUpon>MedicaidMCO_Audit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\MedicaidMCO_Audit.aspx.vb">
+      <DependentUpon>MedicaidMCO_Audit.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\MedicareMCO.aspx.designer.vb">
+      <DependentUpon>MedicareMCO.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\MedicareMCO.aspx.vb">
+      <DependentUpon>MedicareMCO.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="ForgetPassword.aspx.designer.vb">
+      <DependentUpon>ForgetPassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ForgetPassword.aspx.vb">
+      <DependentUpon>ForgetPassword.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\AgingReports.aspx.designer.vb">
+      <DependentUpon>AgingReports.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\AgingReports.aspx.vb">
+      <DependentUpon>AgingReports.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\AuthDenialReport.aspx.designer.vb">
+      <DependentUpon>AuthDenialReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\AuthDenialReport.aspx.vb">
+      <DependentUpon>AuthDenialReport.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ChargesBySoftware.aspx.designer.vb">
+      <DependentUpon>ChargesBySoftware.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ChargesBySoftware.aspx.vb">
+      <DependentUpon>ChargesBySoftware.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ClientCompare.aspx.designer.vb">
+      <DependentUpon>ClientCompare.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ClientCompare.aspx.vb">
+      <DependentUpon>ClientCompare.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ClientReview_Allclients.aspx.designer.vb">
+      <DependentUpon>ClientReview_Allclients.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ClientReview_Allclients.aspx.vb">
+      <DependentUpon>ClientReview_Allclients.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\EmailAlertSubscribers.aspx.designer.vb">
+      <DependentUpon>EmailAlertSubscribers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\EmailAlertSubscribers.aspx.vb">
+      <DependentUpon>EmailAlertSubscribers.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Admin\FindUser.aspx.designer.vb">
+      <DependentUpon>FindUser.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\FindUser.aspx.vb">
+      <DependentUpon>FindUser.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Admin\MaintainAccountExecutive.aspx.designer.vb">
+      <DependentUpon>MaintainAccountExecutive.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\MaintainAccountExecutive.aspx.vb">
+      <DependentUpon>MaintainAccountExecutive.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Admin\MaintainCompany.aspx.designer.vb">
+      <DependentUpon>MaintainCompany.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\MaintainCompany.aspx.vb">
+      <DependentUpon>MaintainCompany.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\MaintainCompanyStaffNotification.aspx.designer.vb">
+      <DependentUpon>MaintainCompanyStaffNotification.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\MaintainCompanyStaffNotification.aspx.vb">
+      <DependentUpon>MaintainCompanyStaffNotification.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\MaintainContactUs.aspx.designer.vb">
+      <DependentUpon>MaintainContactUs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\MaintainContactUs.aspx.vb">
+      <DependentUpon>MaintainContactUs.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Admin\MaintainEPCRType.aspx.designer.vb">
+      <DependentUpon>MaintainEPCRType.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\MaintainEPCRType.aspx.vb">
+      <DependentUpon>MaintainEPCRType.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\MaintainReportCategories.aspx.designer.vb">
+      <DependentUpon>MaintainReportCategories.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\MaintainReportCategories.aspx.vb">
+      <DependentUpon>MaintainReportCategories.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Admin\MaintainReportFilters.aspx.designer.vb">
+      <DependentUpon>MaintainReportFilters.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\MaintainReportFilters.aspx.vb">
+      <DependentUpon>MaintainReportFilters.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Admin\MaintainUploadFileType.aspx.designer.vb">
+      <DependentUpon>MaintainUploadFileType.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\MaintainUploadFileType.aspx.vb">
+      <DependentUpon>MaintainUploadFileType.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\MaintainUserAccount.aspx.designer.vb">
+      <DependentUpon>MaintainUserAccount.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\MaintainUserAccount.aspx.vb">
+      <DependentUpon>MaintainUserAccount.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Admin\MaintainNewsFeed.aspx.designer.vb">
+      <DependentUpon>MaintainNewsFeed.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\MaintainNewsFeed.aspx.vb">
+      <DependentUpon>MaintainNewsFeed.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ScheduleMonthEndReports.aspx.designer.vb">
+      <DependentUpon>ScheduleMonthEndReports.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\ScheduleMonthEndReports.aspx.vb">
+      <DependentUpon>ScheduleMonthEndReports.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="App_Code\SharedFunctions.vb" />
+    <Compile Include="App_Code\CGCipher.vb" />
+    <Compile Include="App_Code\CGZoho.vb" />
+    <Compile Include="cipher.aspx.designer.vb">
+      <DependentUpon>cipher.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="cipher.aspx.vb">
+      <DependentUpon>cipher.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="ContactUs.aspx.designer.vb">
+      <DependentUpon>ContactUs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ContactUs.aspx.vb">
+      <DependentUpon>ContactUs.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Error.aspx.designer.vb">
+      <DependentUpon>Error.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Error.aspx.vb">
+      <DependentUpon>Error.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ErrorPermissions.aspx.designer.vb">
+      <DependentUpon>ErrorPermissions.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ErrorPermissions.aspx.vb">
+      <DependentUpon>ErrorPermissions.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="FileDownload.aspx.designer.vb">
+      <DependentUpon>FileDownload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FileDownload.aspx.vb">
+      <DependentUpon>FileDownload.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="FileUpload.aspx.designer.vb">
+      <DependentUpon>FileUpload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FileUpload.aspx.vb">
+      <DependentUpon>FileUpload.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="MonthEndReportDownload.aspx.designer.vb">
+      <DependentUpon>MonthEndReportDownload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MonthEndReportDownload.aspx.vb">
+      <DependentUpon>MonthEndReportDownload.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports.aspx.designer.vb">
+      <DependentUpon>Reports.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports.aspx.vb">
+      <DependentUpon>Reports.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reports\AdminReports.aspx.designer.vb">
+      <DependentUpon>AdminReports.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\AdminReports.aspx.vb">
+      <DependentUpon>AdminReports.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\AveragePaymentPerCall.aspx.designer.vb">
+      <DependentUpon>AveragePaymentPerCall.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\AveragePaymentPerCall.aspx.vb">
+      <DependentUpon>AveragePaymentPerCall.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ClientReview.aspx.designer.vb">
+      <DependentUpon>ClientReview.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ClientReview.aspx.vb">
+      <DependentUpon>ClientReview.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\ClientReview_Consolidated.aspx.designer.vb">
+      <DependentUpon>ClientReview_Consolidated.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ClientReview_Consolidated.aspx.vb">
+      <DependentUpon>ClientReview_Consolidated.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\HighLowRunCount.aspx.designer.vb">
+      <DependentUpon>HighLowRunCount.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\HighLowRunCount.aspx.vb">
+      <DependentUpon>HighLowRunCount.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reports\MedicareMCO_Audit.aspx.designer.vb">
+      <DependentUpon>MedicareMCO_Audit.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\MedicareMCO_Audit.aspx.vb">
+      <DependentUpon>MedicareMCO_Audit.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\NetRevenueComparison.aspx.designer.vb">
+      <DependentUpon>NetRevenueComparison.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\NetRevenueComparison.aspx.vb">
+      <DependentUpon>NetRevenueComparison.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reports\PaymentBySoftware.aspx.designer.vb">
+      <DependentUpon>PaymentBySoftware.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\PaymentBySoftware.aspx.vb">
+      <DependentUpon>PaymentBySoftware.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\PaymentDetailByDateOfEntryGB.aspx.designer.vb">
+      <DependentUpon>PaymentDetailByDateOfEntryGB.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\PaymentDetailByDateOfEntryGB.aspx.vb">
+      <DependentUpon>PaymentDetailByDateOfEntryGB.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\PaymentDetailByDOE.aspx.designer.vb">
+      <DependentUpon>PaymentDetailByDOE.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\PaymentDetailByDOE.aspx.vb">
+      <DependentUpon>PaymentDetailByDOE.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\PaymentForDaySheet.aspx.designer.vb">
+      <DependentUpon>PaymentForDaySheet.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\PaymentForDaySheet.aspx.vb">
+      <DependentUpon>PaymentForDaySheet.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\PaymentSummaryByDOE.aspx.designer.vb">
+      <DependentUpon>PaymentSummaryByDOE.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\PaymentSummaryByDOE.aspx.vb">
+      <DependentUpon>PaymentSummaryByDOE.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reports\PCSRepetitiveTransport.aspx.designer.vb">
+      <DependentUpon>PCSRepetitiveTransport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\PCSRepetitiveTransport.aspx.vb">
+      <DependentUpon>PCSRepetitiveTransport.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\RefundDetailByDOE.aspx.designer.vb">
+      <DependentUpon>RefundDetailByDOE.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\RefundDetailByDOE.aspx.vb">
+      <DependentUpon>RefundDetailByDOE.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\RefundSummaryByDOE.aspx.designer.vb">
+      <DependentUpon>RefundSummaryByDOE.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\RefundSummaryByDOE.aspx.vb">
+      <DependentUpon>RefundSummaryByDOE.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Reports\UserReports.aspx.designer.vb">
+      <DependentUpon>UserReports.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\UserReports.aspx.vb">
+      <DependentUpon>UserReports.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="ResetPassword.aspx.designer.vb">
+      <DependentUpon>ResetPassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ResetPassword.aspx.vb">
+      <DependentUpon>ResetPassword.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="RunsUpload.aspx.designer.vb">
+      <DependentUpon>RunsUpload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RunsUpload.aspx.vb">
+      <DependentUpon>RunsUpload.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.vb">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.vb">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\MyExtensions\MyWebExtension.vb">
+      <VBMyExtensionTemplateID>Microsoft.VisualBasic.Web.MyExtension</VBMyExtensionTemplateID>
+      <VBMyExtensionTemplateVersion>1.0.0.0</VBMyExtensionTemplateVersion>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Admin\SiteAdministration.aspx.designer.vb">
+      <DependentUpon>SiteAdministration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\SiteAdministration.aspx.vb">
+      <DependentUpon>SiteAdministration.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Site.Master.designer.vb">
+      <DependentUpon>Site.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Site.Master.vb">
+      <DependentUpon>Site.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Unsubscribe.aspx.designer.vb">
+      <DependentUpon>Unsubscribe.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Unsubscribe.aspx.vb">
+      <DependentUpon>Unsubscribe.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="UserAccountManagement.aspx.designer.vb">
+      <DependentUpon>UserAccountManagement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserAccountManagement.aspx.vb">
+      <DependentUpon>UserAccountManagement.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="WUC\MaintainCreateUser.ascx.designer.vb">
+      <DependentUpon>MaintainCreateUser.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WUC\MaintainCreateUser.ascx.vb">
+      <DependentUpon>MaintainCreateUser.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WUC\MaintainUserAccount.ascx.designer.vb">
+      <DependentUpon>MaintainUserAccount.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WUC\MaintainUserAccount.ascx.vb">
+      <DependentUpon>MaintainUserAccount.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WUC\UserAccountList.ascx.designer.vb">
+      <DependentUpon>UserAccountList.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="WUC\UserAccountList.ascx.vb">
+      <DependentUpon>UserAccountList.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="libman.json" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <Content Include="packages.config" />
+    <Content Include="Site.Master" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>50473</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:50473/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

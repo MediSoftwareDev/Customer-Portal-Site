@@ -1,0 +1,505 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Emails>
+	<Email id="alert">
+		<body>
+			<![CDATA[
+      
+      <table style="text-align: left; border: 0px; padding: 0px; border-collapse: collapse;
+    mso-table-lspace: 0pt; mso-table-rspace: 0pt; border: 0px" class="contentInner"
+    id="contentInner" width="600" cellspacing="0" cellpadding="0" border="0">
+    <tbody>
+        <tr>
+            <td style="text-align: left; border: 0px; padding: 0px; border-collapse: collapse;
+                mso-table-lspace: 0pt; mso-table-rspace: 0pt;" valign="top">
+                <a name="Top"></a>
+                <div id="page-container" class="zpcontent-wrapper dnd-container" baseposition="pos_jclTEAl_TyGWecGeoHcB-A">
+                    <div id="elm_4jsYT9FfRkSVHCRMUslyCA" class="zpelement-wrapper image" imagealign="left"
+                        style="background-color: transparent;">
+                        <div componenttopbordersize="none" componenttopborderstyle="none" componentbottombordersize="none"
+                            componentbottomborderstyle="none" componentbgcolor="transparent" componentborder="none">
+                            <div class="zpAlignPos" style="float: left; text-align: center; width: 100%; margin-bottom: 2px;">
+                                <img class="zpImage" src="https://customerportal.medicount.com/images/email/advisory-bulletin.png"
+                                    size="F" alt="" title="" style="border: 0px solid currentColor; width: 100%;
+                                    margin-right: 10px; padding: 0px;"><div class="zpImageCaption" style="text-align: center;
+                                        margin: 0px auto; width: 100%;">
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="elm_cgJ6x3D8ScyGw2Mcl2EoHw" class="zpelement-wrapper text" style="background-color: transparent;
+                        box-shadow: none; " "="">
+                        <div>
+                            <p style="text-align: center; line-height: 1.7;">
+                            </p>
+                            <p align="left">
+                                <span style="font-family: calibri, candara, segoe, &quot; font-size: large; line-height: 1.7;
+                                    font-family: optima, arial, sans-serif; color: #545454; background-color: transparent;">
+                                    <font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif" size="4"
+                                        color="#5a696b">A <font color="#ff0000"><strong>NEW ALERT</strong> </font>has been
+                                        posted to the Medicount Customer Portal. Please log into the portal to view the
+                                        alert:</font></span></p>
+                            <p align="left">
+                                <span style="font-family: calibri, candara, segoe, &quot; font-size: large; line-height: 1.7;
+                                    font-family: optima, arial, sans-serif; color: #545454; background-color: transparent;">
+                                    <font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif" size="4"
+                                        color="#5a696b"><a href="https://customerportal.medicount.com/">https://customerportal.medicount.com/</a></font></span></p>
+                            <span style="font-family: calibri, candara, segoe, &quot; font-size: large; line-height: 1.7;
+                                font-family: optima, arial, sans-serif; color: #545454; background-color: transparent;">
+                                <font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif" size="4"
+                                    color="#5a696b"></font></span>
+                            <p>
+                            </p>
+                            <span style="font-family: calibri, candara, segoe, &quot; font-size: large; line-height: 1.7;
+                                font-family: optima, arial, sans-serif; color: #545454; background-color: transparent;">
+                                <font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif" size="4"
+                                    color="#5a696b">
+                                    <p style="text-align: center; line-height: 1.7;">
+                                        <br>
+                                        Please Contact Your Account Representative with Questions</p>
+										<p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Amy Eckhart <a href="mailto:aeckhardt@medicount.com">
+                                            aeckhardt@medicount.com</a> 513-667-2348</font></p>
+											<p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Chris Adkins <a href="mailto:cadkins@medicount.com">
+                                            cadkins@medicount.com</a> 513-667-2193</font></p>
+				                        <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Debby Pifer - <a href="mailto:dpifer@medicount.com">
+                                            dpifer@medicount.com</a> 513-801-1183</font></p>
+				                        <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Heath Smedley - <a href="mailto:hsmedley@medicount.com">
+                                            hsmedley@medicount.com</a> 513-612-3157</font></p>
+                                        <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Jennifer Miller - <a href="mailto:jmiller@medicount.com">
+                                            jmiller@medicount.com</a>513-806-8554</font></p> 
+                                        <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Michelle Davis <a href="mailto:mdavis@medicount.com">
+                                            mdavis@medicount.com</a> 440-463-9853</font></p>
+				                        <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Ted Jennings - <a href="mailto:tjennings@medicount.com">
+                                            tjennings@medicount.com</a> 513-612-3145</font></p>
+                                        <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Tim Newcomb <a href="mailto:tnewcomb@medicount.com">
+                                            tnewcomb@medicount.com</a> 513-612-3140</font></p>   
+                                   
+                                </font></span>
+                       
+                            <p style="text-align: left; line-height: 1.7;">
+                                <span style="line-height: 1.7; background-color: transparent;"><font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif"
+                                    size="4"></font></span>
+                            </p>
+                        </div>
+                    </div>
+                    <div id="elm_o_Hhzi_SQf6jtkMiSfVXPg" class="zpelement-wrapper spacebar" style="background-color: transparent;">
+                        <div class="spacebar" componenttopbordersize="none" componenttopborderstyle="none"
+                            componentborder="none" componentbottombordersize="none" componentbottomborderstyle="none"
+                            componentbgcolor="transparent" >
+                            <span>&nbsp;&nbsp;&nbsp;</span>
+                        </div>
+                        <div class="zpresizer">
+                        </div>
+                    </div>
+                    <div id="elm_v8iDSwXxSwa0yofsqmrmcQ" class="zpelement-wrapper text" style="background-color: rgb(255, 255, 255);
+                        box-shadow: none;">
+                        <div componentbgcolor="#FFFFFF" style="line-height: 1.7; background-color: rgb(255, 255, 255);">
+                            
+                            <div style="font: 16pt/1.7 calibri, helvetica, arial, sans-serif; color: rgb(10, 175, 169);
+                                text-transform: none; text-indent: 0px; letter-spacing: normal; margin-top: 0px;
+                                margin-bottom: 0px; word-spacing: 0px; white-space: normal; widows: 1; font-size-adjust: none;
+                                font-stretch: normal; background-color: rgb(255, 255, 255); -webkit-text-stroke-width: 0px;">
+                                <b style="font-size: 16pt;">About Medicount</b></div>
+                            <div style="font: 14pt/1.7 calibri, helvetica, arial, sans-serif; color: rgb(80, 90, 99);
+                                text-transform: none; text-indent: 0px; letter-spacing: normal; margin-top: 0px;
+                                margin-bottom: 0px; word-spacing: 0px; white-space: normal; widows: 1; font-size-adjust: none;
+                                font-stretch: normal; background-color: rgb(255, 255, 255); -webkit-text-stroke-width: 0px;">
+                                <div style="color: rgb(93, 103, 112); font-family: calibri,helvetica,arial,sans-serif;
+                                    font-size: 11pt; margin-top: 0px; margin-bottom: 0px;">
+                                    <span style="line-height: 1.7; font-size: 14pt;">
+                                        <div>
+                                            <div>
+                                                <span></span>
+                                            </div>
+                                            <font style="font-size: 11pt;" size="11">Medicount is proud to be the leading EMS billing
+                                                service provider in the mid-west region with over 30 years of proven experience
+                                                in the EMS billing segment. We work with local municipalities to help them maximize
+                                                their revenue potential by designing and managing an accurate, efficient, compliant
+                                                and seamless billing and collection system that meets their individual needs. &nbsp;&nbsp;If
+                                                you are interested in exploring ways to maximize your revenue potential or evaluating
+                                                your options in EMS service providers, please visit&nbsp;medicount.com&nbsp;or give
+                                                us a call at 1-800-962-1484.&nbsp;</font><div>
+                                                    <span><span></span></span>
+                                                </div>
+                                        </div>
+                                    </span>
+                                </div>
+                            </div>
+                            <br>
+                            <p>
+                            </p>
+                        </div>
+                    </div>
+                    <div id="elm_RDKJMo64R-qkEAUfs0iLTw" class="zpelement-wrapper image" imagealign="left"
+                        style="background-color: transparent;">
+                        <div componenttopbordersize="none" componenttopborderstyle="none" componentbottombordersize="none"
+                            componentbottomborderstyle="none" componentbgcolor="transparent" componentborder="none">
+                            <div class="zpAlignPos" style="float: left; text-align: center; width: 100%; margin-bottom: 2px;">
+                                <img class="zpImage" src="https://customerportal.medicount.com/images/email/medicount_email_footer_600px.jpg"
+                                    size="F" alt="" title="" style="border: 0px solid currentColor; width: 100%;
+                                    margin-right: 10px; padding: 0px;"><div class="zpImageCaption" style="text-align: center;
+                                        margin: 0px auto; width: 100%;">
+                                    </div>
+                            </div>
+                        </div>
+                        <table style="background-color:#f7f7f7;border-color:#f0f0f0;border-width:1px;border-style:solid;" width="100%" cellspacing="0" cellpadding="0"><tbody><tr><td>
+	<table class="tmplfooter" style="background-color:#f7f7f7;width:600px;" id="F_INNER" cellspacing="0" cellpadding="9" align="center">
+	<tbody><tr><td align="center">
+		<div style="text-align:center;" class="txtsize">
+		
+		<div style="color:#333;font-size:11px;font-family:Arial;">This email was sent by <a style="color:#0000FF;font-size:11px;font-family:Arial;" target="" href="mailto:info@medicount.com"><span style="color:#0000FF;font-size:11px;font-family:Arial;">info@medicount.com</span></a> because you had indicated you would like to receive a notification when a new Medicount alert is posted.</div>
+		<div style="padding-top:3px;color:#333;font-size:11px;font-family:Arial;" class="txtsize">Not interested? <a style="color:#0000FF;font-size:11px;font-family:Arial;" target="" href="https://customerportal.medicount.com/unsubscribe.aspx/" rel="nofollow"><span style="color:#0000FF;font-size:11px;font-family:Arial;">Unsubscribe</span></a></div>
+		<div style="margin-top:5px;color:#333;font-size:11px;font-family:Arial;"></div> 
+		<div style="padding-top:3px;color:#acacac;font-size:11px;font-family:Arial;" class="txtsize">Medicount Management | 10361 Spartan Dr
+ | Cincinnati, OH 45215</div>
+		<div style="margin-top:5px" class="txtsize"><span></span></div>
+		
+		</div>
+	</td></tr>
+</tbody></table>
+	</td></tr>
+</tbody></table>
+                    </div>
+                </div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+      
+      ]]>
+
+		</body>
+	</Email>
+	<Email id="adminfileupload">
+		<body>
+			<![CDATA[
+      
+      <table style="text-align: left; border: 0px; padding: 0px; border-collapse: collapse;
+    mso-table-lspace: 0pt; mso-table-rspace: 0pt; border: 0px" class="contentInner"
+    id="contentInner" width="600" cellspacing="0" cellpadding="0" border="0">
+    <tbody>
+        <tr>
+            <td style="text-align: left; border: 0px; padding: 0px; border-collapse: collapse;
+                mso-table-lspace: 0pt; mso-table-rspace: 0pt;" valign="top">
+                <a name="Top"></a>
+                <div id="page-container" class="zpcontent-wrapper dnd-container" baseposition="pos_jclTEAl_TyGWecGeoHcB-A">
+                    <div id="elm_4jsYT9FfRkSVHCRMUslyCA" class="zpelement-wrapper image" imagealign="left"
+                        style="background-color: transparent;">
+                        <div componenttopbordersize="none" componenttopborderstyle="none" componentbottombordersize="none"
+                            componentbottomborderstyle="none" componentbgcolor="transparent" componentborder="none">
+                            <div class="zpAlignPos" style="float: left; text-align: center; width: 100%; margin-bottom: 2px;">
+                                <img class="zpImage" src="https://customerportal.medicount.com/images/email/advisory-bulletin.png"
+                                    size="F" alt="" title="" style="border: 0px solid currentColor; width: 100%;
+                                    margin-right: 10px; padding: 0px;"><div class="zpImageCaption" style="text-align: center;
+                                        margin: 0px auto; width: 100%;">
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="elm_cgJ6x3D8ScyGw2Mcl2EoHw" class="zpelement-wrapper text" style="background-color: transparent;
+                        box-shadow: none; " "="">
+                        <div>
+                            <p style="text-align: center; line-height: 1.7;">
+                            </p>
+                            <p align="left">
+                                <span style="font-family: calibri, candara, segoe, &quot; font-size: large; line-height: 1.7;
+                                    font-family: optima, arial, sans-serif; color: #545454; background-color: transparent;">
+                                    <font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif" size="4"
+                                        color="#5a696b">A <font color="#ff0000"><strong>NEW FILE</strong> </font>has been
+                                        uploaded to the Medicount Customer Portal by a Medicount staff member. Please log into the portal to access the file.  #####THEFILENAME#####</font></span></p>
+                            <p align="left">
+                                <span style="font-family: calibri, candara, segoe, &quot; font-size: large; line-height: 1.7;
+                                    font-family: optima, arial, sans-serif; color: #545454; background-color: transparent;">
+                                    <font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif" size="4"
+                                        color="#5a696b"><a href="https://customerportal.medicount.com/">https://customerportal.medicount.com/</a></font></span></p>
+                            <span style="font-family: calibri, candara, segoe, &quot; font-size: large; line-height: 1.7;
+                                font-family: optima, arial, sans-serif; color: #545454; background-color: transparent;">
+                                <font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif" size="4"
+                                    color="#5a696b"></font></span>
+                            <p>
+                            </p>
+                            <span style="font-family: calibri, candara, segoe, &quot; font-size: large; line-height: 1.7;
+                                font-family: optima, arial, sans-serif; color: #545454; background-color: transparent;">
+                                <font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif" size="4"
+                                    color="#5a696b">
+                                    <p style="text-align: center; line-height: 1.7;">
+                                        <br>
+                                        Please Contact Your Account Representative with Questions</p>
+                                   <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Debby Pifer - <a href="mailto:dpifer@medicount.com">
+                                            dpifer@medicount.com</a> 513-801-1183</font></p>
+				   <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Heath Smedley - <a href="mailto:hsmedley@medicount.com">
+                                            hsmedley@medicount.com</a> 859-307-0629</font></p>
+                                    <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Jennifer Miller - <a href="mailto:jmiller@medicount.com">
+                                            jmiller@medicount.com</a> 513-806-8554</font></p> 
+                                    <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Michelle Davis <a href="mailto:mdavis@medicount.com">
+                                            mdavis@medicount.com</a> 440-463-9853</font></p>
+				    <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Ted Jennings - <a href="mailto:tjennings@medicount.com">
+                                            tjennings@medicount.com</a> 513-592-1584</font></p>
+                                    <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Tim Newcomb <a href="mailto:tnewcomb@medicount.com">
+                                            tnewcomb@medicount.com</a> 513-225-5223</font></p>   
+
+                                </font></span>
+                       
+                            <p style="text-align: left; line-height: 1.7;">
+                                <span style="line-height: 1.7; background-color: transparent;"><font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif"
+                                    size="4"></font></span>
+                            </p>
+                        </div>
+                    </div>
+                    <div id="elm_o_Hhzi_SQf6jtkMiSfVXPg" class="zpelement-wrapper spacebar" style="background-color: transparent;">
+                        <div class="spacebar" componenttopbordersize="none" componenttopborderstyle="none"
+                            componentborder="none" componentbottombordersize="none" componentbottomborderstyle="none"
+                            componentbgcolor="transparent" >
+                            <span>&nbsp;&nbsp;&nbsp;</span>
+                        </div>
+                        <div class="zpresizer">
+                        </div>
+                    </div>
+                    <div id="elm_v8iDSwXxSwa0yofsqmrmcQ" class="zpelement-wrapper text" style="background-color: rgb(255, 255, 255);
+                        box-shadow: none;">
+                        <div componentbgcolor="#FFFFFF" style="line-height: 1.7; background-color: rgb(255, 255, 255);">
+                            
+                            <div style="font: 16pt/1.7 calibri, helvetica, arial, sans-serif; color: rgb(10, 175, 169);
+                                text-transform: none; text-indent: 0px; letter-spacing: normal; margin-top: 0px;
+                                margin-bottom: 0px; word-spacing: 0px; white-space: normal; widows: 1; font-size-adjust: none;
+                                font-stretch: normal; background-color: rgb(255, 255, 255); -webkit-text-stroke-width: 0px;">
+                                <b style="font-size: 16pt;">About Medicount</b></div>
+                            <div style="font: 14pt/1.7 calibri, helvetica, arial, sans-serif; color: rgb(80, 90, 99);
+                                text-transform: none; text-indent: 0px; letter-spacing: normal; margin-top: 0px;
+                                margin-bottom: 0px; word-spacing: 0px; white-space: normal; widows: 1; font-size-adjust: none;
+                                font-stretch: normal; background-color: rgb(255, 255, 255); -webkit-text-stroke-width: 0px;">
+                                <div style="color: rgb(93, 103, 112); font-family: calibri,helvetica,arial,sans-serif;
+                                    font-size: 11pt; margin-top: 0px; margin-bottom: 0px;">
+                                    <span style="line-height: 1.7; font-size: 14pt;">
+                                        <div>
+                                            <div>
+                                                <span></span>
+                                            </div>
+                                            <font style="font-size: 11pt;" size="11">Medicount is proud to be the leading EMS billing
+                                                service provider in the mid-west region with over 30+ years of proven experience
+                                                in the EMS billing segment. We work with local municipalities to help them maximize
+                                                their revenue potential by designing and managing an accurate, efficient, compliant
+                                                and seamless billing and collection system that meets their individual needs. &nbsp;&nbsp;If
+                                                you are interested in exploring ways to maximize your revenue potential or evaluating
+                                                your options in EMS service providers, please visit&nbsp;medicount.com&nbsp;or give
+                                                us a call at 1-800-962-1484.&nbsp;</font><div>
+                                                    <span><span></span></span>
+                                                </div>
+                                        </div>
+                                    </span>
+                                </div>
+                            </div>
+                            <br>
+                            <p>
+                            </p>
+                        </div>
+                    </div>
+                    <div id="elm_RDKJMo64R-qkEAUfs0iLTw" class="zpelement-wrapper image" imagealign="left"
+                        style="background-color: transparent;">
+                        <div componenttopbordersize="none" componenttopborderstyle="none" componentbottombordersize="none"
+                            componentbottomborderstyle="none" componentbgcolor="transparent" componentborder="none">
+                            <div class="zpAlignPos" style="float: left; text-align: center; width: 100%; margin-bottom: 2px;">
+                                <img class="zpImage" src="https://customerportal.medicount.com/images/email/medicount_email_footer_600px.jpg"
+                                    size="F" alt="" title="" style="border: 0px solid currentColor; width: 100%;
+                                    margin-right: 10px; padding: 0px;"><div class="zpImageCaption" style="text-align: center;
+                                        margin: 0px auto; width: 100%;">
+                                    </div>
+                            </div>
+                        </div>
+                        <table style="background-color:#f7f7f7;border-color:#f0f0f0;border-width:1px;border-style:solid;" width="100%" cellspacing="0" cellpadding="0"><tbody><tr><td>
+	<table class="tmplfooter" style="background-color:#f7f7f7;width:600px;" id="F_INNER" cellspacing="0" cellpadding="9" align="center">
+	<tbody><tr><td align="center">
+		<div style="text-align:center;" class="txtsize">
+		
+		<div style="color:#333;font-size:11px;font-family:Arial;">This email was sent by <a style="color:#0000FF;font-size:11px;font-family:Arial;" target="" href="mailto:info@medicount.com"><span style="color:#0000FF;font-size:11px;font-family:Arial;">info@medicount.com</span></a> because you had indicated you would like to receive a notification when a new Medicount alert is posted.</div>
+		<div style="padding-top:3px;color:#333;font-size:11px;font-family:Arial;" class="txtsize">Not interested? <a style="color:#0000FF;font-size:11px;font-family:Arial;" target="" href="https://customerportal.medicount.com/unsubscribe.aspx/" rel="nofollow"><span style="color:#0000FF;font-size:11px;font-family:Arial;">Unsubscribe</span></a></div>
+		<div style="margin-top:5px;color:#333;font-size:11px;font-family:Arial;"></div> 
+		<div style="padding-top:3px;color:#acacac;font-size:11px;font-family:Arial;" class="txtsize">Medicount Management | 10361 Spartan Dr
+ | Cincinnati, OH 45215</div>
+		<div style="margin-top:5px" class="txtsize"><span></span></div>
+		
+		</div>
+	</td></tr>
+</tbody></table>
+	</td></tr>
+</tbody></table>
+                    </div>
+                </div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+      
+      ]]>
+
+		</body>
+	</Email>
+	<Email id="standard-autoresponse">
+		<body>
+			<![CDATA[
+    
+    <table style="text-align: left; border: 0px; padding: 0px; border-collapse: collapse;
+    mso-table-lspace: 0pt; mso-table-rspace: 0pt; border: 0px" class="contentInner"
+    id="contentInner" width="600" cellspacing="0" cellpadding="0" border="0">
+    <tbody>
+        <tr>
+            <td style="text-align: left; border: 0px; padding: 0px; border-collapse: collapse;
+                mso-table-lspace: 0pt; mso-table-rspace: 0pt;" valign="top">
+                <a name="Top"></a>
+                <div id="page-container" class="zpcontent-wrapper dnd-container" baseposition="pos_jclTEAl_TyGWecGeoHcB-A">
+                    <div id="elm_4jsYT9FfRkSVHCRMUslyCA" class="zpelement-wrapper image" imagealign="left"
+                        style="background-color: transparent;">
+                        <div componenttopbordersize="none" componenttopborderstyle="none" componentbottombordersize="none"
+                            componentbottomborderstyle="none" componentbgcolor="transparent" componentborder="none">
+                            <div class="zpAlignPos" style="float: left; text-align: center; width: 100%; margin-bottom: 2px;">
+                                <img class="zpImage" src="http://campaign-image.com/zohocampaigns/70274000001461011_zc_v3_medicount_advisory_bulletin_noncust_041116.png"
+                                    size="F" alt="" title="" style="border: 0px solid currentColor; width: 100%;
+                                    margin-right: 10px; padding: 0px;"><div class="zpImageCaption" style="text-align: center;
+                                        margin: 0px auto; width: 100%;">
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="elm_cgJ6x3D8ScyGw2Mcl2EoHw" class="zpelement-wrapper text" style="background-color: transparent;
+                        box-shadow: none; " "="">
+                        <div>
+                            <p style="text-align: center; line-height: 1.7;">
+                            </p>
+                            <p align="left">
+                                <span style="font-family: calibri, candara, segoe, &quot; font-size: large; line-height: 1.7;
+                                    font-family: optima, arial, sans-serif; color: #545454; background-color: transparent;">
+                                    <font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif" size="4"
+                                        color="#5a696b">This email was sent to acknowledge our receipt of your submission.  We will review and contact you as soon as possible.</font></span></p>
+                            <p align="left">
+                                <span style="font-family: calibri, candara, segoe, &quot; font-size: large; line-height: 1.7;
+                                    font-family: optima, arial, sans-serif; color: #545454; background-color: transparent;">
+                                    <font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif" size="4"
+                                        color="#5a696b"><a href="https://customerportal.medicount.com/">https://customerportal.medicount.com/</a></font></span></p>
+                            <span style="font-family: calibri, candara, segoe, &quot; font-size: large; line-height: 1.7;
+                                font-family: optima, arial, sans-serif; color: #545454; background-color: transparent;">
+                                <font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif" size="4"
+                                    color="#5a696b"></font></span>
+                            <p>
+                            </p>
+                            <span style="font-family: calibri, candara, segoe, &quot; font-size: large; line-height: 1.7;
+                                font-family: optima, arial, sans-serif; color: #545454; background-color: transparent;">
+                                <font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif" size="4"
+                                    color="#5a696b">
+                                    <p style="text-align: center; line-height: 1.7;">
+                                        <br>
+                                        Please Contact Your Account Representative with Questions</p>
+				   <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Debby Pifer - <a href="mailto:dpifer@medicount.com">
+                                            dpifer@medicount.com</a> 513-801-1183</font></p>
+				   <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Heath Smedley - <a href="mailto:hsmedley@medicount.com">
+                                            hsmedley@medicount.com</a> 859-307-0629</font></p>
+                                    <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Jennifer Miller - <a href="mailto:jmiller@medicount.com">
+                                            jmiller@medicount.com</a> 513-806-8554</font></p> 
+                                    <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Michelle Davis <a href="mailto:mdavis@medicount.com">
+                                            mdavis@medicount.com</a> 440-463-9853</font></p>
+				    <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Ted Jennings - <a href="mailto:tjennings@medicount.com">
+                                            tjennings@medicount.com</a> 513-592-1584</font></p>
+                                    <p style="text-align: center; line-height: 1em;">
+                                        <font face="Calibri" size="4" color="#5a696b">Tim Newcomb <a href="mailto:tnewcomb@medicount.com">
+                                            tnewcomb@medicount.com</a> 513-225-5223</font></p>   
+                                </font></span>
+                       
+                            <p style="text-align: left; line-height: 1.7;">
+                                <span style="line-height: 1.7; background-color: transparent;"><font face="Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif"
+                                    size="4"></font></span>
+                            </p>
+                        </div>
+                    </div>
+                    <div id="elm_o_Hhzi_SQf6jtkMiSfVXPg" class="zpelement-wrapper spacebar" style="background-color: transparent;">
+                        <div class="spacebar" componenttopbordersize="none" componenttopborderstyle="none"
+                            componentborder="none" componentbottombordersize="none" componentbottomborderstyle="none"
+                            componentbgcolor="transparent" >
+                            <span>&nbsp;&nbsp;&nbsp;</span>
+                        </div>
+                        <div class="zpresizer">
+                        </div>
+                    </div>
+                    <div id="elm_v8iDSwXxSwa0yofsqmrmcQ" class="zpelement-wrapper text" style="background-color: rgb(255, 255, 255);
+                        box-shadow: none;">
+                        <div componentbgcolor="#FFFFFF" style="line-height: 1.7; background-color: rgb(255, 255, 255);">
+                            
+                            <div style="font: 16pt/1.7 calibri, helvetica, arial, sans-serif; color: rgb(10, 175, 169);
+                                text-transform: none; text-indent: 0px; letter-spacing: normal; margin-top: 0px;
+                                margin-bottom: 0px; word-spacing: 0px; white-space: normal; widows: 1; font-size-adjust: none;
+                                font-stretch: normal; background-color: rgb(255, 255, 255); -webkit-text-stroke-width: 0px;">
+                                <b style="font-size: 16pt;">About Medicount</b></div>
+                            <div style="font: 14pt/1.7 calibri, helvetica, arial, sans-serif; color: rgb(80, 90, 99);
+                                text-transform: none; text-indent: 0px; letter-spacing: normal; margin-top: 0px;
+                                margin-bottom: 0px; word-spacing: 0px; white-space: normal; widows: 1; font-size-adjust: none;
+                                font-stretch: normal; background-color: rgb(255, 255, 255); -webkit-text-stroke-width: 0px;">
+                                <div style="color: rgb(93, 103, 112); font-family: calibri,helvetica,arial,sans-serif;
+                                    font-size: 11pt; margin-top: 0px; margin-bottom: 0px;">
+                                    <span style="line-height: 1.7; font-size: 14pt; background-color: rgb(59, 5, 1);">
+                                        <div>
+                                            <div>
+                                                <span></span>
+                                            </div>
+                                            <font style="font-size: 11pt;" size="11">Medicount is proud to be the leading EMS billing
+                                                service provider in the mid-west region with over 30 years of proven experience
+                                                in the EMS billing segment. We work with local municipalities to help them maximize
+                                                their revenue potential by designing and managing an accurate, efficient, compliant
+                                                and seamless billing and collection system that meets their individual needs. &nbsp;&nbsp;If
+                                                you are interested in exploring ways to maximize your revenue potential or evaluating
+                                                your options in EMS service providers, please visit&nbsp;medicount.com&nbsp;or give
+                                                us a call at 1-800-962-1484.&nbsp;</font><div>
+                                                    <span><span></span></span>
+                                                </div>
+                                        </div>
+                                    </span>
+                                </div>
+                            </div>
+                            <br>
+                            <p>
+                            </p>
+                        </div>
+                    </div>
+                    <div id="elm_RDKJMo64R-qkEAUfs0iLTw" class="zpelement-wrapper image" imagealign="left"
+                        style="background-color: transparent;">
+                        <div componenttopbordersize="none" componenttopborderstyle="none" componentbottombordersize="none"
+                            componentbottomborderstyle="none" componentbgcolor="transparent" componentborder="none">
+                            <div class="zpAlignPos" style="float: left; text-align: center; width: 100%; margin-bottom: 2px;">
+                                <img class="zpImage" src="http://campaign-image.com/zohocampaigns/70274000001461011_zc_v17_medicount_email_footer_600px.jpg"
+                                    size="F" alt="" title="" style="border: 0px solid currentColor; width: 100%;
+                                    margin-right: 10px; padding: 0px;"><div class="zpImageCaption" style="text-align: center;
+                                        margin: 0px auto; width: 100%;">
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+
+    ]]>
+		</body>
+	</Email>
+
+
+</Emails>

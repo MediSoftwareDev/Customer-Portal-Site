@@ -1,0 +1,174 @@
+﻿<%@ Master Language="VB" AutoEventWireup="true" CodeBehind="Site.master.vb" Inherits="Customer_Portal.SiteMaster" %>
+
+<%@ Import Namespace="Client_Protal" %>
+<%@ Import Namespace="Microsoft.AspNet.Identity" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head runat="server">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Medicount Customer Portal</title>
+    <link rel="stylesheet" href="<%=ResolveUrl("~/css/smoothness/jquery-ui-1.9.0.custom.min.css")%>" />
+    <link rel="stylesheet" href="<%=ResolveUrl("~/css/CustomerPortal.css")%>" />
+
+    <script type="text/javascript"> var rootUrl = "<%=ResolveUrl("~/") %>"</script>
+    <script type="text/javascript" src="<%=ResolveUrl("~/js/jquery-1.8.2.js")%>"></script>
+    <script type="text/javascript" src="<%=ResolveUrl("~/js/jquery-ui-1.9.0.custom.min.js")%>"></script>
+    <script type="text/javascript" src="<%=ResolveUrl("~/js/CustomerPortal.js")%>"></script>
+    <%--Chatbot Code --%>
+    <script type="text/javascript" id="zohodeskasap">var d = document; s = d.createElement("script"), s.type = "text/javascript", s.id = "zohodeskasapscript", s.defer = !0, s.nonce = "{place_your_nonce_value_here}", s.src = "https://desk.zoho.com/portal/api/web/asapApp/998150000001217001?orgId=854325595", t = d.getElementsByTagName("script")[0], t.parentNode.insertBefore(s, t), window.ZohoDeskAsapReady = function (s) { var e = window.ZohoDeskAsap__asyncalls = window.ZohoDeskAsap__asyncalls || []; window.ZohoDeskAsapReadyStatus ? (s && e.push(s), e.forEach(s => s && s()), window.ZohoDeskAsap__asyncalls = null) : s && e.push(s) };</script>
+
+    <style>
+        /* Example selector for seal image inside your div */
+        .seal-container a {
+            width: 80px !important; /* Set your desired width */
+            height: auto !important;
+        }
+        /* For more precise targeting, inspect the seal image after load */
+    </style>
+
+    <asp:ContentPlaceHolder ID="Header" runat="server"></asp:ContentPlaceHolder>
+</head>
+
+
+<body>
+    <form runat="server">
+
+        <!-- Menu -->
+        <div id="divMenu" align="center">
+            <table width="90%">
+                <tr>
+                    <td width="8%"></td>
+                    <td width="500px" align="left">
+                        <table>
+                            <tr>
+                                <td>
+                                    <img alt="" src="~/images/MedicountCPLogo.png" runat="server" /></td>
+                                <td>
+                                    <div class="seal-container">
+                                        <script type="text/javascript" defer>
+                                            (function (d, s, i) {
+                                                var c = d.createElement(s), g = d.getElementsByTagName(s)[0];
+                                                c.async = true; c.src = 'https://app-prod.compliancygroup.com/seal.js?key=' + i; g.parentNode.insertBefore(c, g);
+                                            })(document, 'script', 'f8122ff3-340f-4a95-815e-f6afc3dd9410')
+                                        </script>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="seal-container">
+                                        <script type="text/javascript" defer>
+                                                (function (d, s, i) {
+                                                    var c = d.createElement(s), g = d.getElementsByTagName(s)[0];
+                                                    c.async = true; c.src = 'https://app-prod.compliancygroup.com/seal.js?key=' + i; g.parentNode.insertBefore(c, g);
+                                                })(document, 'script', '05c87283-e343-4cda-8e73-dca47c4f4eba')
+                                        </script>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="seal-container">
+                                        <script type="text/javascript" defer>
+                                                (function (d, s, i) {
+                                                    var c = d.createElement(s), g = d.getElementsByTagName(s)[0];
+                                                    c.async = true; c.src = 'https://app-prod.compliancygroup.com/seal.js?key=' + i; g.parentNode.insertBefore(c, g);
+                                                })(document, 'script', 'f8357b81-61e8-41f6-bfb2-9ecf134d5ea3')
+                                        </script>
+                                    </div>
+                                </td>
+                            </tr>
+
+                        </table>
+                    </td>
+
+
+
+
+
+
+                    <td align="right">
+                        <table>
+                            <tr>
+                                <td width="80px"></td>
+                                <td align="right">
+                                    <asp:Label ID="lbCompanyList" runat="server" Font-Size="14px" Font-Bold="true" ForeColor="#666666"></asp:Label>
+                                </td>
+                                <td align="right">
+                                    <asp:LinkButton ID="lbLogout" runat="server" Font-Size="12px" ForeColor="#99CC00" Text="Logout"></asp:LinkButton>
+                                </td>
+
+                            </tr>
+                            <tr>
+                                <td colspan="3" align="right">
+                                    <asp:DropDownList ID="ddlCompanyList" runat="server" AutoPostBack="true" Height="24px" Width="300px"></asp:DropDownList>
+                                    <asp:DropDownList ID="ddlCompanyCode" runat="server" AutoPostBack="true" Height="24px" Width="80px"></asp:DropDownList>
+                                    <asp:Label ID="lbCompanyName" runat="server" Font-Size="14px"></asp:Label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="3"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="3" align="right" width="500px">
+                                    <asp:Label ID="lblAEName" runat="server" Font-Size="12px"></asp:Label>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td align="right">
+                        <a id="lnkTheHub" title="The HUB is your go to spot for Newletters, Advisory Bulletins, training videos, documentation, HIPPA, the lastest industry news and much more ..." onclick="javascript:w= window.open('https://medicount.com/the-hub/','TheHub');" style="cursor: pointer">
+                            <img alt="" src="~/images/hub_logo_sm.png" runat="server" /></a><br />
+                    </td>
+                </tr>
+            </table>
+            <table width="90%">
+                <tr>
+                    <td width="5%" align="center" id="tdHome" runat="server"><a href="../Home.aspx" id="lbHome" title="Home" onmouseover="ChangeMenuOn(this.id)" onmouseout="ChangeMenuOff(this.id)" class="MainMenu">HOME</a></td>
+                    <td width="9%" align="center" id="tdDashboard" runat="server"><a href="../Dashboard.aspx" id="lbDashboard" title="24 Month Snapshot EMS Runs and Revenue" onmouseover="ChangeMenuOn(this.id)" onmouseout="ChangeMenuOff(this.id)" class="MainMenu">DASHBOARD</a></td>
+                    <td width="10%" align="center" id="tdRunsUpload" runat="server"><a href="../RunsUpload.aspx" id="lbRunUpload" title="Upload Run File to Medicount" onmouseover="ChangeMenuOn(this.id)" onmouseout="ChangeMenuOff(this.id)" class="MainMenu">SEND RUN FILES</a></td>
+                    <td width="10%" align="center" id="tdFileUpload" runat="server"><a href="../FileUpload.aspx" id="lbFileUpload" title="Upload Other Files to Medicount" onmouseover="ChangeMenuOn(this.id)" onmouseout="ChangeMenuOff(this.id)" class="MainMenu">SEND FILES</a></td>
+                    <td width="9%" align="center" id="tdFileDownload" runat="server"><a href="../FileDownload.aspx" id="lbFileDownload" title="Download files provided by Medicount" onmouseover="ChangeMenuOn(this.id)" onmouseout="ChangeMenuOff(this.id)" class="MainMenu">GET FILES</a></td>
+                    <td width="7%" align="center" id="tdReports" runat="server"><a href="../Reports.aspx" id="lbReports" title="Run Reports" onmouseover="ChangeMenuOn(this.id)" onmouseout="ChangeMenuOff(this.id)" class="MainMenu">REPORTS</a></td>
+                    <td width="7%" align="center" id="tdAuditReports" runat="server"><a href="../AuditReports.aspx" id="lbAuditReports" title="Audit Reports" onmouseover="ChangeMenuOn(this.id)" onmouseout="ChangeMenuOff(this.id)" class="MainMenu">AUDIT REPORTS</a></td>
+                    <td width="10%" align="center" id="tdUserAccount" runat="server"><a href="../UserAccountManagement.aspx" id="lbAccount" title="Maintain Your Account" onmouseover="ChangeMenuOn(this.id)" onmouseout="ChangeMenuOff(this.id)" class="MainMenu">MY ACCOUNT</a></td>
+                    <td width="10%" align="center" id="tdContactUs" runat="server"><a href="../ContactUs.aspx" id="lbContact" title="Send Message to Medicount" onmouseover="ChangeMenuOn(this.id)" onmouseout="ChangeMenuOff(this.id)" class="MainMenu">CONTACT US</a></td>
+                    <td width="10%" align="center" id="tdSiteAdmin" runat="server"><a href="../Admin/SiteAdministration.aspx" id="lbSiteAdmin" title="Maintain Customer Portal Site" onmouseover="ChangeMenuOn(this.id)" onmouseout="ChangeMenuOff(this.id)" class="MainMenu">SITE ADMIN</a></td>
+                    <td width="11%" align="center" id="tdContactForm" runat="server" style="border-radius: 10px; border:1px solid #333; background-color: #95D50A;"><a href="ContactForm.html" id="lbContactForm" target="_blank" title="Help Desk Ticket" onmouseover="ChangeMenuOn(this.id)" onmouseout="ChangeMenuOff(this.id)" class="MainMenu">HELP DESK TICKET</a></td>
+                </tr>
+                <tr>
+                    <td colspan="8"></td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- spacer -->
+        <div style="background-color: #FFFFFF; height: 10px;">
+        </div>
+
+        <!-- border line -->
+        <div id="divBorderLine">
+            <br />
+        </div>
+
+        <!-- body content -->
+        <table align="center" width="100%" style="background-color: #F7F7F7">
+            <tr>
+                <td>
+                    <asp:ContentPlaceHolder ID="BodyContent" runat="server"></asp:ContentPlaceHolder>
+                </td>
+            </tr>
+        </table>
+
+        <!-- spacer -->
+        <div style="background-color: #F7F7F7; height: 30px;">
+        </div>
+
+        <!-- copyright -->
+        <div id="divFooter" align="center" style="vertical-align: middle;">
+            <p class="Footer">©Medicount | 10361 Spartan Drive Cincinnati, Ohio 45215-1220 | 513-772-4465</p>
+        </div>
+
+    </form>
+</body>
+
+</html>
