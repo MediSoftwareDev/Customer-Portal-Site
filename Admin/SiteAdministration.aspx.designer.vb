@@ -32,6 +32,15 @@ Partial Public Class SiteAdministration
     Protected WithEvents pnlAdminReports As Global.System.Web.UI.WebControls.Panel
 
     '''<summary>
+    '''pnlReportConfig control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents pnlReportConfig As Global.System.Web.UI.WebControls.Panel
+
+    '''<summary>
     '''pnlAuditReports control.
     '''</summary>
     '''<remarks>
@@ -57,15 +66,6 @@ Partial Public Class SiteAdministration
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
     Protected WithEvents pnlSiteConfigAdmin As Global.System.Web.UI.WebControls.Panel
-
-    '''<summary>
-    '''pnlReportConfig control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents pnlReportConfig As Global.System.Web.UI.WebControls.Panel
 
     '''<summary>
     '''pnlSnapShotProcess control.

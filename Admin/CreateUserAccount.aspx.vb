@@ -59,6 +59,7 @@ Public Class CreateUserAccount
             ddlSecurity.Items(2).Enabled = True
             ddlSecurity.Items(3).Enabled = True
             ddlSecurity.Items(4).Enabled = True
+            ddlSecurity.Items(5).Enabled = True
             ddlSecurity.SelectedIndex = 2  'Manager
         Else
             ddlSecurity.Items(2).Enabled = False

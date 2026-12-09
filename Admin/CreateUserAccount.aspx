@@ -53,6 +53,7 @@
                         <asp:ListItem Value="2" Enabled="False">Manager</asp:ListItem>
                         <asp:ListItem Value="3" Enabled="False">Administrator</asp:ListItem>
                         <asp:ListItem Value="4">Auditor</asp:ListItem>
+                        <asp:ListItem Value="5" Enabled="False">AE</asp:ListItem>
                     </asp:DropDownList>
                     <asp:RequiredFieldValidator ID="SecurityRequired" runat="server" InitialValue="0" ControlToValidate="ddlSecurity" Display="Dynamic" ErrorMessage="* Required" ForeColor="Red" ValidationGroup="CreateUser" />
                 </td>
