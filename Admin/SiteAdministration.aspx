@@ -96,7 +96,8 @@
                         <a href="../Reports/AdminReports.aspx?ReportName=AdminReportExecutionLog" id="ReportLog" title="Report Execution Log" onmouseover="ChangeSubMenuOn(this.id)" onmouseout="ChangeSubMenuOff(this.id)" class="SubMenu">Report Execution Log</a><br />
                         <a href="../Reports/AdminReports.aspx?ReportName=CustomerPortalSurvey" id="CustomerPortalSurvey" title="Survey Report" onmouseover="ChangeSubMenuOn(this.id)" onmouseout="ChangeSubMenuOff(this.id)" class="SubMenu">Survey Report</a><br />
                         <a href="/Admin/FolderSyncLog.aspx" id="FolderSyncLog" title="Folder Sync Log" onmouseover="ChangeSubMenuOn(this.id)" onmouseout="ChangeSubMenuOff(this.id)" class="SubMenu">Folder Sync Log</a><br />
-
+                        <h2>Maintain AE User Accounts</h2>
+                        <a href="/Admin/MaintainAEUserAccount.aspx" id="lbMaintainAEUser" title="Maintain account executive user accounts for anyone" onmouseover="ChangeSubMenuOn(this.id)" onmouseout="ChangeSubMenuOff(this.id)" class="SubMenu">Maintain AE User Accounts</a><br />
                     </asp:Panel>
                 </td>
 
@@ -134,7 +135,7 @@
                         <h2>User Account Management</h2>
                         <a href="MaintainUserAccount.aspx" id="lbMaintainUser" title="Maintain user accounts for anyone" onmouseover="ChangeSubMenuOn(this.id)" onmouseout="ChangeSubMenuOff(this.id)" class="SubMenu">Maintain User Accounts</a><br />
                         <a href="FindUser.aspx" id="lbFindUser" title="Search for a user account" onmouseover="ChangeSubMenuOn(this.id)" onmouseout="ChangeSubMenuOff(this.id)" class="SubMenu">Find User Account</a><br />
-                        <a href="MaintainAEUserAccount.aspx" id="lbMaintainAEUser" title="Maintain account executive user accounts for anyone" onmouseover="ChangeSubMenuOn(this.id)" onmouseout="ChangeSubMenuOff(this.id)" class="SubMenu">Maintain AE User Accounts</a><br />
+                      
                     </asp:Panel>
 
                     <asp:Panel ID="pnlChargeRateForms" runat="server" Width="240px">

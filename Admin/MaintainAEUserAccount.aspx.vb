@@ -10,7 +10,7 @@ Public Class MaintainAEUserAccount
 
     Protected Sub Page_Load(ByVal sender As Object, ByVal e As System.EventArgs) Handles Me.Load
         'If user is not security level Admin then do not allow access to page
-        If Session("SecRole") = "Admin" Then
+        If Session("SecRole") = "Admin" Or Session("SecRole") = "Manager" Then
             'Allow Access
         Else
             Response.Redirect("~/ErrorPermissions.aspx")
