@@ -87,29 +87,44 @@ Public Class MaintainAEUserAccount
         Dim dtUsers As New DataTable
         Dim User_Email As String = Convert.ToString(HttpContext.Current.Session("Email"))
         Try
+            Dim selectedValue As String = ddlCompany.SelectedValue.Trim()
+            Dim companyIdValue As Object = DBNull.Value
+
+            If selectedValue <> "" AndAlso selectedValue <> "0" Then
+                Dim companyId As Integer
+
+                If Not Integer.TryParse(selectedValue, companyId) OrElse companyId <= 0 Then
+                    gvUsers.DataSource = Nothing
+                    gvUsers.DataBind()
+                    LogPageError("LoadUsersGrid", "The selected company value is not a valid CompanyID.")
+                    Return
+                End If
+
+                companyIdValue = companyId
+            End If
+
             cmd.CommandType = CommandType.StoredProcedure
             cmd.CommandText = "spMaint_GetAEUsers"
-            cmd.Parameters.Add("@CompanyID", SqlDbType.Int).Value = ddlCompany.SelectedValue
-            'cmd.Parameters.Add("@UserTypeDes", SqlDbType.NChar).Value = secRole
+            cmd.Parameters.Add("@CompanyID", SqlDbType.Int).Value = companyIdValue
             cmd.Parameters.Add("@UserEmail", SqlDbType.NChar).Value = User_Email
             cmd.Connection = SharedFunctions.GetDbConnection()
+
             adapter.SelectCommand = cmd
             adapter.Fill(dtUsers)
 
             If dtUsers.Rows.Count > 0 Then
                 Dim dataView As New DataView(dtUsers)
 
-                If IsNothing(ViewState("SortDirection")) = False Then
+                If ViewState("SortDirection") IsNot Nothing Then
                     dataView.Sort = ViewState("SortDirection").ToString()
                 End If
 
                 gvUsers.DataSource = dataView
-                gvUsers.DataBind()
             Else
                 gvUsers.DataSource = Nothing
-                gvUsers.DataBind()
-
             End If
+
+            gvUsers.DataBind()
 
         Catch ex As Exception
             LogPageError("LoadUsersGrid", ex.Message)

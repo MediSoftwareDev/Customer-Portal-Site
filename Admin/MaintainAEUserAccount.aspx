@@ -8,7 +8,7 @@
         <table width="90%">
             <tr>
                 <td colspan="2" align="left" width="20%"><h3>Maintain AE User Accounts</h3></td>
-                <td align="right"><asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="SiteAdministration.aspx" onmouseover="ChangePageLinkOn(this.id)" onmouseout="ChangePageLinkOff(this.id)" CssClass="BackToReportLink">Back To Site Administration</asp:HyperLink></td>
+                <td align="right"><asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="../Admin/SiteAdministration.aspx" onmouseover="ChangePageLinkOn(this.id)" onmouseout="ChangePageLinkOff(this.id)" CssClass="BackToReportLink">Back To Site Administration</asp:HyperLink></td>
             </tr>
             <tr><td><br /></td></tr>
             <tr>
