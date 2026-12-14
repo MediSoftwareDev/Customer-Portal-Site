@@ -74,14 +74,14 @@
                 </tr>
                 <tr>
                     <td align="left">
-                        <asp:Label ID="lblUsername" runat="server" AssociatedControlID="tbEmail"><b>Username:</b></asp:Label>
+                        <asp:Label ID="lblUsername" runat="server" AssociatedControlID="tbUsername"><b>Username:</b></asp:Label>
                     </td>
                 </tr>
                 <tr>
                     <td>
                         <asp:TextBox ID="tbUsername" runat="server" Width="220px" Font-Names="Verdana,Geneva,Tahoma,sans-serif" Font-Size="12px"></asp:TextBox>
                         <asp:RequiredFieldValidator ID="rfvUsername" runat="server" 
-                            ControlToValidate="tbEmail" ErrorMessage="Please enter your Username." 
+                            ControlToValidate="tbUsername" ErrorMessage="Please enter your Username."
                             ToolTip="Username is required." ForeColor="Red">*</asp:RequiredFieldValidator>
                     </td>
                 </tr>
@@ -154,7 +154,7 @@
                     <td>
                         <asp:TextBox ID="tbRepeatPassword" runat="server" TextMode="Password" Width="220px" Font-Names="Verdana,Geneva,Tahoma,sans-serif" Font-Size="12px"></asp:TextBox>
                         <asp:RequiredFieldValidator ID="rfRepeatPassword" runat="server" 
-                            ControlToValidate="tbPassword" ErrorMessage="><br />Please confirm your NEW password." 
+                            ControlToValidate="tbRepeatPassword" ErrorMessage="><br />Please confirm your NEW password."
                             ToolTip="Repeating your new password is required."  ForeColor="Red">*</asp:RequiredFieldValidator>
                          <asp:CompareValidator ID="cvRepeatPassword" runat="server" ControlToCompare="tbPassword" ControlToValidate="tbRepeatPassword" 
                     Display="Dynamic" ErrorMessage="The Password and Confirmation Password must match.<br />" ForeColor="Red" />
@@ -163,7 +163,14 @@
                 <tr><td class="auto-style1"><br /></td></tr>
                 <tr>
                     <td align="center" colspan="2">
-                        <asp:Button ID="btnLogin" runat="server" Text="Reset Password" OnClick="ResetPassword"  />
+                        <asp:Label ID="lbResetError" runat="server" ForeColor="Red" EnableViewState="False"></asp:Label>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center" colspan="2">
+                        <asp:Button ID="btnLogin" runat="server" Text="Reset Password" OnClick="ResetPassword" />
+                        &nbsp;
+                        <asp:Button ID="btnCancel" runat="server" Text="Cancel" OnClick="CancelReset" CausesValidation="False" />
                     </td>
                 </tr>
                 <tr><td><br /></td></tr>

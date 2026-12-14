@@ -239,6 +239,16 @@ Partial Public Class ResetPassword
     Protected WithEvents btnLogin As Global.System.Web.UI.WebControls.Button
 
     '''<summary>
+    '''btnCancel control.
+    '''</summary>
+    Protected WithEvents btnCancel As Global.System.Web.UI.WebControls.Button
+
+    '''<summary>
+    '''lbResetError control.
+    '''</summary>
+    Protected WithEvents lbResetError As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
     '''ConfirmationPanel control.
     '''</summary>
     '''<remarks>

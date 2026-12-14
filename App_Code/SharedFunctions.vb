@@ -53,8 +53,8 @@ Public Class SharedFunctions
 
             SMTPServer.Send(MailMsg)
         Catch ex As SmtpException
-            LogError("SharedFunctions - SendEmail function", "To: " & ToAddress & "  Subject: " & ToSubject & "  Error: " & ex.Message & "-" & ex.InnerException.ToString)
-            Throw New Exception("Error sending email: " & ex.Message & "-" & ex.InnerException.ToString)
+            LogError("SharedFunctions - SendEmail function", "To: " & ToAddress & "  Subject: " & ToSubject & "  Error: " & ex.ToString())
+            Throw New Exception("Error sending email: " & ex.Message, ex)
         End Try
 
     End Sub
@@ -114,8 +114,8 @@ Public Class SharedFunctions
 
             SMTPServer.Send(MailMsg)
         Catch ex As SmtpException
-            LogError("SharedFunctions - SendEmail function", "To: " & ToAddress & "  Subject: " & ToSubject & "  Error: " & ex.Message & "-" & ex.InnerException.ToString)
-            Throw New Exception("Error sending email: " & ex.Message & "-" & ex.InnerException.ToString)
+            LogError("SharedFunctions - SendEmail function", "To: " & ToAddress & "  Subject: " & ToSubject & "  Error: " & ex.ToString())
+            Throw New Exception("Error sending email: " & ex.Message, ex)
         End Try
 
     End Sub
@@ -172,8 +172,8 @@ Public Class SharedFunctions
 
             SMTPServer.Send(MailMsg)
         Catch ex As SmtpException
-            LogError("SharedFunctions - SendEMailOTPVerify function", "To: " & ToAddress & "  Subject: " & ToSubject & "  Error: " & ex.Message & "-" & ex.InnerException.ToString)
-            Throw New Exception("Error sending email: " & ex.Message & "-" & ex.InnerException.ToString)
+            LogError("SharedFunctions - SendEMailOTPVerify function", "To: " & ToAddress & "  Subject: " & ToSubject & "  Error: " & ex.ToString())
+            Throw New Exception("Error sending email: " & ex.Message, ex)
         End Try
 
     End Sub
@@ -218,8 +218,8 @@ Public Class SharedFunctions
             strReturn = "TRUE"
         Catch ex As Exception
             strReturn = ex.ToString()
-            LogError("SharedFunctions - MultiPartMimeCustomerAutoReply function", "To: " & ToEmail & "  Subject: " & Subject & "  Error: " & ex.Message & "-" & ex.InnerException.ToString)
-            Throw New Exception("Error sending email: " & ex.Message & "-" & ex.InnerException.ToString)
+            LogError("SharedFunctions - MultiPartMimeCustomerAutoReply function", "To: " & ToEmail & "  Subject: " & Subject & "  Error: " & ex.ToString())
+            Throw New Exception("Error sending email: " & ex.Message, ex)
         End Try
 
         Return strReturn
@@ -981,6 +981,25 @@ Public Class SharedFunctions
             cmd.Dispose()
         End Try
 
+    End Function
+
+    Shared Function ResetSelfServicePassword(Username As String, NewPassword As String, UserEmail As String) As Boolean
+        Dim encryptedPassword As String = CGCipher.Encrypt(NewPassword, SharedFunctions.GetCompany())
+
+        Try
+            Using connection As SqlConnection = SharedFunctions.GetDbConnection()
+                Using cmd As New SqlCommand("UPDATE tblUsers SET [Password] = @Password, PasswordLastUpdated = GETDATE(), LastUpdatedDate = GETDATE() WHERE UserName = @UserName AND Email = @Email", connection)
+                    cmd.Parameters.Add("@Password", SqlDbType.NVarChar, 255).Value = encryptedPassword
+                    cmd.Parameters.Add("@UserName", SqlDbType.NVarChar, 50).Value = Username
+                    cmd.Parameters.Add("@Email", SqlDbType.NVarChar, 200).Value = UserEmail
+                    connection.Open()
+                    Return cmd.ExecuteNonQuery() > 0
+                End Using
+            End Using
+        Catch ex As Exception
+            LogError("Shared Functions - ResetSelfServicePassword", ex.ToString())
+            Return False
+        End Try
     End Function
 
     'Check current password against user typed password

@@ -14,14 +14,25 @@
 
     End Sub
 
+    Protected Sub CancelReset(sender As Object, e As EventArgs)
+        If Session("UserName") IsNot Nothing Then
+            Response.Redirect("~/Home.aspx")
+        Else
+            Response.Redirect("~/Login.aspx")
+        End If
+    End Sub
+
     Protected Sub ResetPassword(sender As Object, e As EventArgs)
         Page.Validate()
 
+        lbResetError.Text = ""
         If (Page.IsValid) Then
 
-            If SharedFunctions.ResetPassword(tbUsername.Text, tbPassword.Text, tbEmail.Text) Then
+            If SharedFunctions.ResetSelfServicePassword(tbUsername.Text, tbPassword.Text, tbEmail.Text) Then
                 ConfirmationPanel.Visible = True
                 LoginPanel.Visible = False
+            Else
+                lbResetError.Text = "Unable to reset the password. Verify the username and email address, then try again."
             End If
         Else
             Response.Write("An error has occurred while attempting to process your request.")
