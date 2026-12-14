@@ -10,6 +10,7 @@ Public Class SharedFunctions
     Shared Sub SendEMail(ByVal ToAddress As String, ByVal ToSubject As String, ByVal ToBody As String, ByVal ParamArray Attachments() As System.Net.Mail.Attachment)
 
         Dim SMTPServer As New SmtpClient
+        SMTPServer.Timeout = 300000
         Dim MailMsg As New MailMessage()
 
         Dim DevEmail As String = System.Configuration.ConfigurationManager.AppSettings("developer.email")
@@ -50,7 +51,7 @@ Public Class SharedFunctions
         Next
 
         Try
-
+            System.Net.ServicePointManager.SecurityProtocol = System.Net.SecurityProtocolType.Tls12
             SMTPServer.Send(MailMsg)
         Catch ex As SmtpException
             LogError("SharedFunctions - SendEmail function", "To: " & ToAddress & "  Subject: " & ToSubject & "  Error: " & ex.ToString())
@@ -64,6 +65,7 @@ Public Class SharedFunctions
     Shared Sub SendSurveyEMail(ByVal ToAddress As String, ByVal ToSubject As String, ByVal ToBody As String, ByVal ParamArray Attachments() As System.Net.Mail.Attachment)
 
         Dim SMTPServer As New SmtpClient
+        SMTPServer.Timeout = 300000
         Dim MailMsg As New MailMessage()
 
         Dim DevEmail As String = System.Configuration.ConfigurationManager.AppSettings("developer.email")
@@ -111,7 +113,7 @@ Public Class SharedFunctions
         MailMsg.AlternateViews.Add(View)
 
         Try
-
+            System.Net.ServicePointManager.SecurityProtocol = System.Net.SecurityProtocolType.Tls12
             SMTPServer.Send(MailMsg)
         Catch ex As SmtpException
             LogError("SharedFunctions - SendEmail function", "To: " & ToAddress & "  Subject: " & ToSubject & "  Error: " & ex.ToString())
@@ -125,6 +127,7 @@ Public Class SharedFunctions
     Shared Sub SendEMailOTPVerify(ByVal ToAddress As String, ByVal ToSubject As String, ByVal ToBody As String)
 
         Dim SMTPServer As New SmtpClient
+        SMTPServer.Timeout = 300000
         Dim MailMsg As New MailMessage()
 
         Dim DevEmail As String = System.Configuration.ConfigurationManager.AppSettings("developer.email")
@@ -169,7 +172,7 @@ Public Class SharedFunctions
         MailMsg.AlternateViews.Add(View)
 
         Try
-
+            System.Net.ServicePointManager.SecurityProtocol = System.Net.SecurityProtocolType.Tls12
             SMTPServer.Send(MailMsg)
         Catch ex As SmtpException
             LogError("SharedFunctions - SendEMailOTPVerify function", "To: " & ToAddress & "  Subject: " & ToSubject & "  Error: " & ex.ToString())
@@ -213,6 +216,8 @@ Public Class SharedFunctions
             ''Dim smtp As SmtpClient = New SmtpClient("127.0.0.1", 25) ''use web.config setting
             ''smtp.UseDefaultCredentials = True ''use web.config setting
             Dim smtp As New SmtpClient
+            smtp.Timeout = 300000
+            System.Net.ServicePointManager.SecurityProtocol = System.Net.SecurityProtocolType.Tls12
             smtp.Send(mail)
             mail.Dispose()
             strReturn = "TRUE"

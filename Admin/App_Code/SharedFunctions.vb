@@ -16,6 +16,7 @@ Public Class SharedFunctions
     Shared Sub SendEMail(ByVal ToAddress As String, ByVal ToSubject As String, ByVal ToBody As String, ByVal ParamArray Attachments() As System.Net.Mail.Attachment)
 
         Dim SMTPServer As New SmtpClient
+        SMTPServer.Timeout = 300000
         Dim MailMsg As New MailMessage()
 
         MailMsg = New MailMessage
@@ -31,6 +32,7 @@ Public Class SharedFunctions
         Next
 
         Try
+            System.Net.ServicePointManager.SecurityProtocol = System.Net.SecurityProtocolType.Tls12
             SMTPServer.Send(MailMsg)
         Catch ex As SmtpException
             LogError("SharedFunctions - SendEmail function", "To: " & ToAddress & "  Subject: " & ToSubject & "  Error: " & ex.Message & "-" & ex.InnerException.ToString)
