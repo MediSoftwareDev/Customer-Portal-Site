@@ -23,6 +23,11 @@ Partial Public Class SiteMaster
     Protected WithEvents Header As Global.System.Web.UI.WebControls.ContentPlaceHolder
 
     '''<summary>
+    '''lnkResetPassword control.
+    '''</summary>
+    Protected WithEvents lnkResetPassword As Global.System.Web.UI.WebControls.HyperLink
+
+    '''<summary>
     '''lbCompanyList control.
     '''</summary>
     '''<remarks>

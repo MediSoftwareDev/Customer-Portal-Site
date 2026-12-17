@@ -94,7 +94,7 @@
                                     <asp:Label ID="lbCompanyList" runat="server" Font-Size="14px" Font-Bold="true" ForeColor="#666666"></asp:Label>
                                 </td>
                                 <td align="right">
-                                    <a href="<%= ResolveUrl("~/ResetPassword.aspx") %>" style="font-size: 12px; color: #99CC00;">Reset Password</a>&nbsp;|&nbsp;
+                                    <asp:HyperLink ID="lnkResetPassword" runat="server" NavigateUrl="~/ResetPassword.aspx" Style="font-size: 12px; color: #99CC00;">Reset Password</asp:HyperLink>&nbsp;|&nbsp;
                                     <asp:LinkButton ID="lbLogout" runat="server" Font-Size="12px" ForeColor="#99CC00" Text="Logout"></asp:LinkButton>
                                 </td>
 

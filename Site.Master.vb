@@ -14,6 +14,13 @@ Public Class SiteMaster
 
     Protected Sub Page_Load(ByVal sender As Object, ByVal e As System.EventArgs) Handles Me.Load
 
+        Dim userRole As String = Convert.ToString(Session("SecRole")).Trim()
+
+        If userRole = "Admin" Then
+            lnkResetPassword.Visible = True
+        Else
+            lnkResetPassword.Visible = False
+        End If
         If Page.IsPostBack = False Then
 
             'If user is manager or admin then show company list dropdown

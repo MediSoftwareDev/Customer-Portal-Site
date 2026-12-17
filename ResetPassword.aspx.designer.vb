@@ -77,78 +77,6 @@ Partial Public Class ResetPassword
     Protected WithEvents rfvUsername As Global.System.Web.UI.WebControls.RequiredFieldValidator
 
     '''<summary>
-    '''lblEmail control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents lblEmail As Global.System.Web.UI.WebControls.Label
-
-    '''<summary>
-    '''tbEmail control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents tbEmail As Global.System.Web.UI.WebControls.TextBox
-
-    '''<summary>
-    '''UserNameRequired control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents UserNameRequired As Global.System.Web.UI.WebControls.RequiredFieldValidator
-
-    '''<summary>
-    '''ValidateEmail control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents ValidateEmail As Global.System.Web.UI.WebControls.RegularExpressionValidator
-
-    '''<summary>
-    '''lbCurrentPassword control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents lbCurrentPassword As Global.System.Web.UI.WebControls.Label
-
-    '''<summary>
-    '''tbCurrentPassword control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents tbCurrentPassword As Global.System.Web.UI.WebControls.TextBox
-
-    '''<summary>
-    '''rfCurrentPassword control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents rfCurrentPassword As Global.System.Web.UI.WebControls.RequiredFieldValidator
-
-    '''<summary>
-    '''cvCurrentPassword control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents cvCurrentPassword As Global.System.Web.UI.WebControls.CustomValidator
-
-    '''<summary>
     '''lbPassword control.
     '''</summary>
     '''<remarks>
@@ -183,51 +111,6 @@ Partial Public Class ResetPassword
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
     Protected WithEvents rePassword As Global.System.Web.UI.WebControls.RegularExpressionValidator
-
-    '''<summary>
-    '''cvNewPassword control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents cvNewPassword As Global.System.Web.UI.WebControls.CompareValidator
-
-    '''<summary>
-    '''lblRepeatPassword control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents lblRepeatPassword As Global.System.Web.UI.WebControls.Label
-
-    '''<summary>
-    '''tbRepeatPassword control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents tbRepeatPassword As Global.System.Web.UI.WebControls.TextBox
-
-    '''<summary>
-    '''rfRepeatPassword control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents rfRepeatPassword As Global.System.Web.UI.WebControls.RequiredFieldValidator
-
-    '''<summary>
-    '''cvRepeatPassword control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents cvRepeatPassword As Global.System.Web.UI.WebControls.CompareValidator
 
     '''<summary>
     '''btnLogin control.

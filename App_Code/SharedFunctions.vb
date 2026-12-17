@@ -988,15 +988,14 @@ Public Class SharedFunctions
 
     End Function
 
-    Shared Function ResetSelfServicePassword(Username As String, NewPassword As String, UserEmail As String) As Boolean
+    Shared Function ResetSelfServicePassword(Username As String, NewPassword As String) As Boolean
         Dim encryptedPassword As String = CGCipher.Encrypt(NewPassword, SharedFunctions.GetCompany())
 
         Try
             Using connection As SqlConnection = SharedFunctions.GetDbConnection()
-                Using cmd As New SqlCommand("UPDATE tblUsers SET [Password] = @Password, PasswordLastUpdated = GETDATE(), LastUpdatedDate = GETDATE() WHERE UserName = @UserName AND Email = @Email", connection)
+                Using cmd As New SqlCommand("UPDATE tblUsers SET [Password] = @Password, PasswordLastUpdated = GETDATE(), LastUpdatedDate = GETDATE() WHERE UserName = @UserName", connection)
                     cmd.Parameters.Add("@Password", SqlDbType.NVarChar, 255).Value = encryptedPassword
                     cmd.Parameters.Add("@UserName", SqlDbType.NVarChar, 50).Value = Username
-                    cmd.Parameters.Add("@Email", SqlDbType.NVarChar, 200).Value = UserEmail
                     connection.Open()
                     Return cmd.ExecuteNonQuery() > 0
                 End Using
