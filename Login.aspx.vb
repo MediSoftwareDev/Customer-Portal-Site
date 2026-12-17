@@ -45,8 +45,6 @@
             lbError.Text = "User Account is locked or inactive. Please contact Medicount for assistance."
         ElseIf Authflag = 3 Then
             lbError.Text = "User Name not found."
-        ElseIf Authflag = 4 Then
-            lbError.Text = "Your User Password is older than 90 days and has expired.  Please <a href=""/ResetPassword.aspx"">Reset Your Password</a>."
         Else
             lbError.Text = "User Name or Password is not correct."
         End If

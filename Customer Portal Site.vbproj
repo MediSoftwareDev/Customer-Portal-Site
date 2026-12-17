@@ -92,7 +92,6 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />
-    <Folder Include="bin\" />
     <Folder Include="My Project\PublishProfiles\" />
     <Folder Include="Reports\ClientCompare\" />
     <Folder Include="Reports\DevUploads\UploadedFiles\" />
@@ -131,6 +130,8 @@
     <Content Include="Admin\MaintainAEUserAccount.aspx" />
     <Content Include="Admin\MaintainFacilityPayer.aspx" />
     <Content Include="Admin\MaintainReportPayerGroup.aspx" />
+    <Content Include="bin\AjaxControlToolkit.dll" />
+    <Content Include="bin\ClosedXML.dll" />
     <Content Include="ContactForm.html" />
     <Content Include="Dashboard.aspx" />
     <Content Include="Home.aspx" />
