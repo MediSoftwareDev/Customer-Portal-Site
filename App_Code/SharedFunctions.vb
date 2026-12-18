@@ -34,14 +34,18 @@ Public Class SharedFunctions
         MailMsg.Body = ToBody
 
         ''copy developer on password resets
-        If DevEmail <> "" And InStr(ToBody, "password is") > 0 Then
-            MailMsg.Bcc.Add(DevEmail)
-        ElseIf DevBCCEmail <> "" Then
-            Dim BCCAddress As String()
-            BCCAddress = Split(DevBCCEmail, ",")
-            For Each strBCC As String In BCCAddress
-                MailMsg.Bcc.Add(New MailAddress(strBCC))
-            Next
+        Dim isTemporaryPasswordEmail As Boolean = InStr(1, ToBody, "Your temporary Medicount password is", CompareMethod.Text) > 0
+        If Not (String.Equals(AppMode, "Prod", StringComparison.OrdinalIgnoreCase) AndAlso isTemporaryPasswordEmail) Then
+
+            If DevEmail <> "" And InStr(ToBody, "password is") > 0 Then
+                MailMsg.Bcc.Add(DevEmail)
+            ElseIf DevBCCEmail <> "" Then
+                Dim BCCAddress As String()
+                BCCAddress = Split(DevBCCEmail, ",")
+                For Each strBCC As String In BCCAddress
+                    MailMsg.Bcc.Add(New MailAddress(strBCC))
+                Next
+            End If
         End If
 
         For Each attach As System.Net.Mail.Attachment In Attachments
