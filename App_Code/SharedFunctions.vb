@@ -1006,6 +1006,55 @@ Public Class SharedFunctions
         End Try
     End Function
 
+    Shared Function ResetNonAdminPassword(Identifier As String, NewPassword As String) As Boolean
+        If String.IsNullOrWhiteSpace(Identifier) Then
+            Return False
+        End If
+
+        Const adminUserTypeId As Integer = 3
+
+        Try
+            Dim encryptedPassword As String = CGCipher.Encrypt(NewPassword, SharedFunctions.GetCompany())
+            Using connection As SqlConnection = SharedFunctions.GetDbConnection()
+                connection.Open()
+
+                Using transaction As SqlTransaction = connection.BeginTransaction(IsolationLevel.Serializable)
+                    Dim userId As Integer
+                    Using lookup As New SqlCommand("SELECT UserID, UserTypeID FROM tblUsers WITH (UPDLOCK, HOLDLOCK) WHERE UserName = @Identifier OR Email = @Identifier", connection, transaction)
+                        lookup.Parameters.Add("@Identifier", SqlDbType.NVarChar, 200).Value = Identifier.Trim()
+
+                        Using reader As SqlDataReader = lookup.ExecuteReader()
+                            If Not reader.Read() OrElse reader.IsDBNull(1) OrElse Convert.ToInt32(reader("UserTypeID")) = adminUserTypeId Then
+                                Return False
+                            End If
+
+                            userId = Convert.ToInt32(reader("UserID"))
+                            If reader.Read() Then
+                                Return False
+                            End If
+                        End Using
+                    End Using
+
+                    Using update As New SqlCommand("UPDATE tblUsers SET [Password] = @Password, PasswordLastUpdated = GETDATE(), LastUpdatedDate = GETDATE() WHERE UserID = @UserID AND UserTypeID <> @AdminUserTypeID", connection, transaction)
+                        update.Parameters.Add("@Password", SqlDbType.NVarChar, 255).Value = encryptedPassword
+                        update.Parameters.Add("@UserID", SqlDbType.Int).Value = userId
+                        update.Parameters.Add("@AdminUserTypeID", SqlDbType.Int).Value = adminUserTypeId
+
+                        If update.ExecuteNonQuery() <> 1 Then
+                            Return False
+                        End If
+                    End Using
+
+                    transaction.Commit()
+                    Return True
+                End Using
+            End Using
+        Catch ex As Exception
+            LogError("Shared Functions - ResetNonAdminPassword", ex.ToString())
+            Return False
+        End Try
+    End Function
+
     'Check current password against user typed password
     Shared Function ConfirmCurrentPassword(Username As String, CurrentPassword As String, UserEmail As String) As Boolean
 

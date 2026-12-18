@@ -79,7 +79,7 @@
                 </tr>
                 <tr>
                     <td>
-                        <asp:TextBox ID="tbUsername" runat="server" ReadOnly="true" Width="220px" Font-Names="Verdana,Geneva,Tahoma,sans-serif" Font-Size="12px"></asp:TextBox>
+                        <asp:TextBox ID="tbUsername" runat="server" Width="220px" MaxLength="200" Font-Names="Verdana,Geneva,Tahoma,sans-serif" Font-Size="12px"></asp:TextBox>
                         <asp:RequiredFieldValidator ID="rfvUsername" runat="server" 
                             ControlToValidate="tbUsername" ErrorMessage="Please enter your Username."
                             ToolTip="Username is required." ForeColor="Red">*</asp:RequiredFieldValidator>
@@ -132,7 +132,7 @@
         </asp:Panel>
         <asp:Panel ID="ConfirmationPanel" runat="server">
             <div class="loginBox confirm">
-                <h2>Your password has been reset.  Please <a href="/Login.aspx">Log in.</a> </h2>
+                <h2><asp:Label ID="lbConfirmationMessage" runat="server"></asp:Label></h2>
             </div>
         </asp:Panel>
 

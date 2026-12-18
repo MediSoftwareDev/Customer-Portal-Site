@@ -113,6 +113,15 @@ Partial Public Class ResetPassword
     Protected WithEvents rePassword As Global.System.Web.UI.WebControls.RegularExpressionValidator
 
     '''<summary>
+    '''lbResetError control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lbResetError As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
     '''btnLogin control.
     '''</summary>
     '''<remarks>
@@ -124,12 +133,11 @@ Partial Public Class ResetPassword
     '''<summary>
     '''btnCancel control.
     '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
     Protected WithEvents btnCancel As Global.System.Web.UI.WebControls.Button
-
-    '''<summary>
-    '''lbResetError control.
-    '''</summary>
-    Protected WithEvents lbResetError As Global.System.Web.UI.WebControls.Label
 
     '''<summary>
     '''ConfirmationPanel control.
@@ -139,4 +147,13 @@ Partial Public Class ResetPassword
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
     Protected WithEvents ConfirmationPanel As Global.System.Web.UI.WebControls.Panel
+
+    '''<summary>
+    '''lbConfirmationMessage control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lbConfirmationMessage As Global.System.Web.UI.WebControls.Label
 End Class
