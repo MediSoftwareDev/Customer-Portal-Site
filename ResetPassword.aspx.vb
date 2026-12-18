@@ -31,6 +31,10 @@
         End If
     End Sub
 
+    Protected Sub GoToLogin(sender As Object, e As EventArgs)
+        Response.Redirect("~/Login.aspx")
+    End Sub
+
     Protected Sub ResetPassword(sender As Object, e As EventArgs)
         If Session("UserName") Is Nothing Then
             Response.Redirect("~/Login.aspx")
@@ -45,7 +49,7 @@
             Dim resetSucceeded As Boolean
 
             If isAdmin Then
-                resetSucceeded = SharedFunctions.ResetNonAdminPassword(tbUsername.Text.Trim(), tbPassword.Text)
+                resetSucceeded = SharedFunctions.ResetUserPassword(tbUsername.Text.Trim(), tbPassword.Text)
             Else
                 resetSucceeded = SharedFunctions.ResetSelfServicePassword(Session("UserName").ToString(), tbPassword.Text)
             End If

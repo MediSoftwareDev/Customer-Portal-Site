@@ -133,6 +133,7 @@
         <asp:Panel ID="ConfirmationPanel" runat="server">
             <div class="loginBox confirm">
                 <h2><asp:Label ID="lbConfirmationMessage" runat="server"></asp:Label></h2>
+                <asp:LinkButton ID="btnGoToLogin" runat="server" Text="Log in" OnClick="GoToLogin" CausesValidation="False" />
             </div>
         </asp:Panel>
 

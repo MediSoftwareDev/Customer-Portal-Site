@@ -1006,12 +1006,10 @@ Public Class SharedFunctions
         End Try
     End Function
 
-    Shared Function ResetNonAdminPassword(Identifier As String, NewPassword As String) As Boolean
+    Shared Function ResetUserPassword(Identifier As String, NewPassword As String) As Boolean
         If String.IsNullOrWhiteSpace(Identifier) Then
             Return False
         End If
-
-        Const adminUserTypeId As Integer = 3
 
         Try
             Dim encryptedPassword As String = CGCipher.Encrypt(NewPassword, SharedFunctions.GetCompany())
@@ -1020,11 +1018,11 @@ Public Class SharedFunctions
 
                 Using transaction As SqlTransaction = connection.BeginTransaction(IsolationLevel.Serializable)
                     Dim userId As Integer
-                    Using lookup As New SqlCommand("SELECT UserID, UserTypeID FROM tblUsers WITH (UPDLOCK, HOLDLOCK) WHERE UserName = @Identifier OR Email = @Identifier", connection, transaction)
+                    Using lookup As New SqlCommand("SELECT UserID FROM tblUsers WITH (UPDLOCK, HOLDLOCK) WHERE UserName = @Identifier OR Email = @Identifier", connection, transaction)
                         lookup.Parameters.Add("@Identifier", SqlDbType.NVarChar, 200).Value = Identifier.Trim()
 
                         Using reader As SqlDataReader = lookup.ExecuteReader()
-                            If Not reader.Read() OrElse reader.IsDBNull(1) OrElse Convert.ToInt32(reader("UserTypeID")) = adminUserTypeId Then
+                            If Not reader.Read() Then
                                 Return False
                             End If
 
@@ -1035,10 +1033,9 @@ Public Class SharedFunctions
                         End Using
                     End Using
 
-                    Using update As New SqlCommand("UPDATE tblUsers SET [Password] = @Password, PasswordLastUpdated = GETDATE(), LastUpdatedDate = GETDATE() WHERE UserID = @UserID AND UserTypeID <> @AdminUserTypeID", connection, transaction)
+                    Using update As New SqlCommand("UPDATE tblUsers SET [Password] = @Password, PasswordLastUpdated = GETDATE(), LastUpdatedDate = GETDATE() WHERE UserID = @UserID", connection, transaction)
                         update.Parameters.Add("@Password", SqlDbType.NVarChar, 255).Value = encryptedPassword
                         update.Parameters.Add("@UserID", SqlDbType.Int).Value = userId
-                        update.Parameters.Add("@AdminUserTypeID", SqlDbType.Int).Value = adminUserTypeId
 
                         If update.ExecuteNonQuery() <> 1 Then
                             Return False
@@ -1050,7 +1047,7 @@ Public Class SharedFunctions
                 End Using
             End Using
         Catch ex As Exception
-            LogError("Shared Functions - ResetNonAdminPassword", ex.ToString())
+            LogError("Shared Functions - ResetUserPassword", ex.ToString())
             Return False
         End Try
     End Function
